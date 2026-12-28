@@ -1,13 +1,6 @@
 {
-  "version": 3,
+  "version": 4,
   "words": [
-    {
-      "word": "stowaway",
-      "partOfSpeech": "n.",
-      "grammarInfo": "[C]",
-      "englishMeaning": "a person who secretly boards a vehicle, such as a ship, an aircraft, etc., in order to travel without paying or being seen",
-      "koreanMeaning": "밀항자, 무임탑승자"
-    },
     {
       "word": "dilapidated",
       "partOfSpeech": "adj.",
@@ -21,6 +14,13 @@
       "grammarInfo": "[I]",
       "englishMeaning": "to stick out",
       "koreanMeaning": "튀어나오다, 돌출되다"
+    },
+    {
+      "word": "stowaway",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who secretly boards a vehicle, such as a ship, an aircraft, etc., in order to travel without paying or being seen",
+      "koreanMeaning": "밀항자, 무임탑승자"
     }
   ]
 }
