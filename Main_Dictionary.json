@@ -1055,3 +1055,540 @@
       "word": "rabid",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
+      "englishMeaning": "affected with rabies",
+      "koreanMeaning": "광견병에 걸린"
+    },
+    {
+      "word": "rabies",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a very serious and often fatal disease that affects animals (such as dogs) and that can be passed on to people if an infected animal bites them",
+      "koreanMeaning": "광견병"
+    },
+    {
+      "word": "ragtag",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[informal] [only before noun]",
+      "englishMeaning": "made up of different people or things and not organized or put together well",
+      "koreanMeaning": "(사람, 조직 등이) 오합지졸의, 어중이떠중이의"
+    },
+    {
+      "word": "recognizance",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [law]",
+      "englishMeaning": "a legal promise made by someone before a court of law that must be kept to avoid being punished",
+      "koreanMeaning": "법정지시이행 서약"
+    },
+    {
+      "word": "rectify",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [formal]",
+      "englishMeaning": "to correct something that is wrong",
+      "koreanMeaning": "(잘못된 것을) 바로잡다"
+    },
+    {
+      "word": "recuperate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to return to normal health or strength after being sick, injured, etc.",
+      "koreanMeaning": "(건강, 기운을) 회복하다, 되찾다"
+    },
+    {
+      "word": "regal",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "of, relating to, or suitable for a king or queen",
+      "koreanMeaning": "제왕의, 장엄한"
+    },
+    {
+      "word": "relentless",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "continuing without becoming weaker, less severe, etc.",
+      "koreanMeaning": "끈질긴, 수그러들지 않는"
+    },
+    {
+      "word": "remand",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [AmE] [law]",
+      "englishMeaning": "to send a case back to another court of law to be tried or dealt with again",
+      "koreanMeaning": "(판결을) 환송하다"
+    },
+    {
+      "word": "remand",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [law] (on remand)",
+      "englishMeaning": "in custody pending trial",
+      "koreanMeaning": "구금 중인, 유치 중인"
+    },
+    {
+      "word": "resound",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [formal]",
+      "englishMeaning": "to fill or echo throughout a place; to be filled or echo with a sound or sounds",
+      "koreanMeaning": "(소리가) 울려 퍼지다"
+    },
+    {
+      "word": "rest assured",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "(that ...)",
+      "englishMeaning": "to be sure; not to need to worry; to trust",
+      "koreanMeaning": "~임을 확신해도 된다, 믿어도 된다"
+    },
+    {
+      "word": "retribution",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [formal]",
+      "englishMeaning": "punishment for doing something wrong",
+      "koreanMeaning": "응징, 징벌, 천벌"
+    },
+    {
+      "word": "revocation",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [formal]",
+      "englishMeaning": "the official cancellation of a decree, decision, or promise",
+      "koreanMeaning": "폐지, 취소, 철회"
+    },
+    {
+      "word": "rig A with B",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to set up equipment or a device or structure, typically in a makeshift or hasty way",
+      "koreanMeaning": "A에 B를 설치하다, 장치하다"
+    },
+    {
+      "word": "ringleader",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [disapproving]",
+      "englishMeaning": "the leader of a group that causes trouble or is involved in an illegal activity",
+      "koreanMeaning": "(범죄 단체 등의) 주모자, 수괴, 우두머리"
+    },
+    {
+      "word": "rummage",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to hastily search for something in a confined space and among many items by carelessly turning things over or pushing things aside",
+      "koreanMeaning": "샅샅이 뒤지다, 이리저리 뒤져보다"
+    },
+    {
+      "word": "rummage",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the act of looking for something among a group of things",
+      "koreanMeaning": "뒤지기"
+    },
+    {
+      "word": "sanctimonious",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal] [disapproving]",
+      "englishMeaning": "pretending to be morally better than other people",
+      "koreanMeaning": "도덕적으로 바른 척하는, 신앙이 깊은 척하는"
+    },
+    {
+      "word": "sap",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a watery juice inside a plant that carries the plant's food",
+      "koreanMeaning": "수액"
+    },
+    {
+      "word": "saturation",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the intensity of a color, expressed as the degree to which it differs from white",
+      "koreanMeaning": "(색의) 채도, 백색과의 혼합 정도"
+    },
+    {
+      "word": "scrupulous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "careful about doing what is honest and morally right",
+      "koreanMeaning": "양심적인"
+    },
+    {
+      "word": "scrupulous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "very careful about doing something correctly",
+      "koreanMeaning": "세심한, 꼼꼼한"
+    },
+    {
+      "word": "second-guess",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [AmE]",
+      "englishMeaning": "to criticize or question actions or decisions of someone often after the results of those actions or decisions are known",
+      "koreanMeaning": "다 끝난 일을 뒤늦게 비판하다"
+    },
+    {
+      "word": "second-guess",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to try to guess or predict what someone or something will do",
+      "koreanMeaning": "예측하다, 추측하다"
+    },
+    {
+      "word": "serrated",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "having a row of small points or teeth along the side like a saw",
+      "koreanMeaning": "톱니모양의"
+    },
+    {
+      "word": "set one's teeth on edge",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to make someone's body feel tense or uncomfortable",
+      "koreanMeaning": "초조하고 불쾌하게 하다"
+    },
+    {
+      "word": "shambles",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[only in singular]",
+      "englishMeaning": "a place or state in which there is great confusion, disorder, or destruction",
+      "koreanMeaning": "난장판, 엉망인 곳"
+    },
+    {
+      "word": "shroud",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a cloth that is used to wrap a dead body",
+      "koreanMeaning": "수의"
+    },
+    {
+      "word": "sleeper agent",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a spy who is placed in a target country or organization, not to undertake an immediate mission, but rather to act as a potential asset if activated",
+      "koreanMeaning": "긴급 사태 발생에 대비하고 있는 첩보원, 잠입요원"
+    },
+    {
+      "word": "slick",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "very smooth and slippery",
+      "koreanMeaning": "미끈거리는, 번지르르한"
+    },
+    {
+      "word": "slick",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "clever in usually a dishonest or deceptive way",
+      "koreanMeaning": "교묘한"
+    },
+    {
+      "word": "slick",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a thin layer of liquid that makes a surface very slippery",
+      "koreanMeaning": "유막"
+    },
+    {
+      "word": "slip up",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to make a mistake",
+      "koreanMeaning": "실수하다"
+    },
+    {
+      "word": "slip-up",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [informal]",
+      "englishMeaning": "a careless mistake",
+      "koreanMeaning": "부주의한 실수"
+    },
+    {
+      "word": "slumber",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[literary]",
+      "englishMeaning": "sleep",
+      "koreanMeaning": "잠, 수면"
+    },
+    {
+      "word": "slumber",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [literary]",
+      "englishMeaning": "to sleep",
+      "koreanMeaning": "잠자다"
+    },
+    {
+      "word": "small-time",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "not very important or successful",
+      "koreanMeaning": "시시한, 삼류의"
+    },
+    {
+      "word": "snap out of something",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to stop being in or to cause someone to stop being in an unhappy condition or mood, a daydream, etc.",
+      "koreanMeaning": "(습관, 상태에서) 벗어나다, 회복하다"
+    },
+    {
+      "word": "snap something up",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to buy or take something quickly or eagerly",
+      "koreanMeaning": "덥석 사버리다, 지르다"
+    },
+    {
+      "word": "spinster",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [old-fashioned] [disapproving] [insulting]",
+      "englishMeaning": "an unmarried woman who is past the usual age for marrying and is considered unlikely to marry",
+      "koreanMeaning": "노처녀, 독신녀"
+    },
+    {
+      "word": "spoke",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "one of the bars that connect the center of a wheel to the rim",
+      "koreanMeaning": "(바퀴의) 바퀴살, 스포크"
+    },
+    {
+      "word": "square one",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the beginning stage or starting point",
+      "koreanMeaning": "시작점, 출발점, 원점"
+    },
+    {
+      "word": "stick/stand out like a sore thumb",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to be very noticeable in usually a bad way",
+      "koreanMeaning": "(불쾌한 방식으로) 아주 두드러지다, 눈에 확 튀다"
+    },
+    {
+      "word": "stool-pigeon",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [informal] [AmE]",
+      "englishMeaning": "a criminal who gives the police information about other criminals",
+      "koreanMeaning": "밀고자, 끄나풀, 프락치"
+    },
+    {
+      "word": "stoop",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to walk or stand with your head and shoulders bent forward",
+      "koreanMeaning": "몸을 굽히다, 구부정하게 서다"
+    },
+    {
+      "word": "stoop",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] (stoop to ~ing)",
+      "englishMeaning": "to do something that is not honest, fair, etc.",
+      "koreanMeaning": "~할 정도로 타락하다, 수치를 무릅쓰고 ~하다"
+    },
+    {
+      "word": "stowaway",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "someone who hides on a ship, airplane, etc., in order to travel without paying or being seen",
+      "koreanMeaning": "밀항자, 무임탑승자"
+    },
+    {
+      "word": "stub",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a short part left after a larger part has been broken off or used up",
+      "koreanMeaning": "(쓰다 남은 것의) 토막, 꽁초, 몽당연필"
+    },
+    {
+      "word": "stub",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a part of a ticket that is kept by the person who uses the ticket",
+      "koreanMeaning": "입장권 같은 표에서 한 쪽을 떼어주고 남은 부분"
+    },
+    {
+      "word": "sub rosa",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "in secret",
+      "koreanMeaning": "은밀히, 남몰래"
+    },
+    {
+      "word": "subside",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to become less strong or intense",
+      "koreanMeaning": "가라앉다, 진정되다"
+    },
+    {
+      "word": "swinging",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[informal] [old-fashioned]",
+      "englishMeaning": "lively or exciting",
+      "koreanMeaning": "활기차고 멋진"
+    },
+    {
+      "word": "take a load off one's feet",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to sit down and relax",
+      "koreanMeaning": "걸터앉다, 편히 앉다"
+    },
+    {
+      "word": "tall order",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [informal]",
+      "englishMeaning": "something that is very difficult to do",
+      "koreanMeaning": "무리한 요구"
+    },
+    {
+      "word": "tantamount",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal] (tantamount to sth)",
+      "englishMeaning": "equal to something in value, meaning, or effect",
+      "koreanMeaning": "(주로 나쁜 것이) ~와 마찬가지의, ~에 버금가는"
+    },
+    {
+      "word": "tend",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to give your attention to and take care of (something or someone)",
+      "koreanMeaning": "돌보다, 보살피다, 관리하다"
+    },
+    {
+      "word": "tertiary",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "third in order, importance, or value",
+      "koreanMeaning": "제3의, 세 번째의"
+    },
+    {
+      "word": "tip someone off",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "(about sth / that S+V)",
+      "englishMeaning": "to give useful or secret information to someone",
+      "koreanMeaning": "(불법적인 일이 발생할 것임을) ~에게 제보하다, 귀띔해 주다"
+    },
+    {
+      "word": "trample",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I] (trample on sth)",
+      "englishMeaning": "to cause damage or pain by walking or stepping heavily on something or someone",
+      "koreanMeaning": "짓밟다"
+    },
+    {
+      "word": "trample",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I] (trample on sth)",
+      "englishMeaning": "to treat other people's rights, wishes, or feelings as if they are worthless or not important",
+      "koreanMeaning": "(권리·감정 등을) 유린하다, 짓밟다"
+    },
+    {
+      "word": "truce",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an agreement between enemies or opponents to stop fighting, arguing, etc., for a certain period of time",
+      "koreanMeaning": "휴전"
+    },
+    {
+      "word": "undercover",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "done or working in a secret way in order to catch criminals or collect information",
+      "koreanMeaning": "비밀근무 중인, 잠복근무 중인"
+    },
+    {
+      "word": "underpin",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to support (a building or other structure) from below by laying a solid foundation below ground level or by substituting stronger for weaker materials",
+      "koreanMeaning": "보강하다, 지지물을 받치다"
+    },
+    {
+      "word": "underpin",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to support, justify, or form the basis for",
+      "koreanMeaning": "(주장 등의) 근거를 대다, 뒷받침하다"
+    },
+    {
+      "word": "up to one's neck in sth",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "seriously or busily involved in",
+      "koreanMeaning": "~에 휘말려, ~에 몰두하여"
+    },
+    {
+      "word": "vagrant",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who has no place to live and no job and who asks people for money",
+      "koreanMeaning": "부랑자, 노숙자"
+    },
+    {
+      "word": "vehement",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "showing strong and often angry feelings",
+      "koreanMeaning": "(분노를 담아) 격렬한"
+    },
+    {
+      "word": "venerable",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "old and respected; valued and respected because of old age, long use, etc.",
+      "koreanMeaning": "공경할 만한, 유서 깊은"
+    },
+    {
+      "word": "vermin",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[only in plural]",
+      "englishMeaning": "small insects and animals such as fleas or mice that are sometimes harmful to plants or other animals and that are difficult to get rid of",
+      "koreanMeaning": "해충, 해수"
+    },
+    {
+      "word": "virile",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "having or suggesting qualities (such as strength and sexual energy) that are associated with men and that are usually considered attractive in men",
+      "koreanMeaning": "남성미 넘치는, 정력이 좋은"
+    },
+    {
+      "word": "wad",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a small mass or ball of soft material",
+      "koreanMeaning": "뭉치, 다발"
+    },
+    {
+      "word": "wager",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [old-fashioned]",
+      "englishMeaning": "an agreement in which people try to guess what will happen and the person who guesses wrong has to give something (such as money) to the person who guesses right",
+      "koreanMeaning": "노름, 내기"
+    },
+    {
+      "word": "wager",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [old-fashioned]",
+      "englishMeaning": "the money or other valuable thing that you could win or lose in a bet",
+      "koreanMeaning": "내기에 걸린 돈"
+    },
+    {
+      "word": "wager",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [old-fashioned]",
+      "englishMeaning": "to risk losing something (such as money) if your guess about what will happen is wrong",
+      "koreanMeaning": "내기하다"
+    },
+    {
+      "word": "wart",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a small, hard lump on the skin caused by a human papilloma virus",
+      "koreanMeaning": "(피부에 생기는) 사마귀"
+    },
+    {
+      "word": "whiff",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[only in singular]",
+      "englishMeaning": "a slight trace or indication",
+      "koreanMeaning": "조짐"
+    }
+  ]
+}
