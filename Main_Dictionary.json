@@ -1,12 +1,992 @@
 {
-  "version": 4,
+  "version": 1,
   "words": [
+    {
+      "word": "abscond",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [formal]",
+      "englishMeaning": "to leave hurriedly and secretly, typically to escape from custody or avoid arrest",
+      "koreanMeaning": "무단이탈하다, 잠적하다"
+    },
+    {
+      "word": "act up",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to behave badly; to act in a way that is not polite or acceptable",
+      "koreanMeaning": "말을 듣지 않다, 버릇없이 굴다"
+    },
+    {
+      "word": "act up",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to not work properly",
+      "koreanMeaning": "제 기능을 하지 않다, 말썽을 부리다"
+    },
+    {
+      "word": "adamant",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "not willing to change an opinion or decision",
+      "koreanMeaning": "단호한, 굳게 믿는"
+    },
+    {
+      "word": "agitator",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [disapproving]",
+      "englishMeaning": "a person who tries to get people angry or upset so that they will support an effort to change a government, company, etc.",
+      "koreanMeaning": "선동가, 여론선전원"
+    },
+    {
+      "word": "alma mater",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the school, college, or university that someone attended",
+      "koreanMeaning": "모교, 출신교"
+    },
+    {
+      "word": "and then some",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "and more in addition to that",
+      "koreanMeaning": "그 외에도 더 많은 것들이, 것들을"
+    },
+    {
+      "word": "anesthesia",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [medical]",
+      "englishMeaning": "insensitivity to pain, especially as artificially induced by the administration of gases or the injection of drugs before surgical operations",
+      "koreanMeaning": "마취, 마취상태"
+    },
+    {
+      "word": "anoint",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to smear or rub with oil, typically as part of a religious ceremony",
+      "koreanMeaning": "(종교 의식에서 머리에) 성유를 바르다"
+    },
+    {
+      "word": "armada",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a large group of ships, boats, etc.",
+      "koreanMeaning": "함대, 군용 비행단"
+    },
+    {
+      "word": "as nutty as a fruit cake",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "very irrational, foolish, or eccentric",
+      "koreanMeaning": "완전히 제 정신이 아닌"
+    },
+    {
+      "word": "backwater",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a part of a river where the water moves slowly because it is away from the main part of the river",
+      "koreanMeaning": "(강의 잔잔한) 후미"
+    },
+    {
+      "word": "backwater",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a quiet place (such as a town or village) where there is little activity, excitement, progress, etc.",
+      "koreanMeaning": "(발전, 변화 등의 영향을 받지 못하는) 후미진 곳, 벽지"
+    },
+    {
+      "word": "barb",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a sharp point that sticks out and backward from the point of an arrow, a fishhook, etc.",
+      "koreanMeaning": "미늘, 가시"
+    },
+    {
+      "word": "be an item",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "(of a couple) to be involved in an established romantic or sexual relationship",
+      "koreanMeaning": "연애하다, 사귀다"
+    },
+    {
+      "word": "be barking up the wrong tree",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to try to do something in a way that will not be successful",
+      "koreanMeaning": "잘못 짚다"
+    },
+    {
+      "word": "be barking up the wrong tree",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to blame or rebuke the wrong person",
+      "koreanMeaning": "엉뚱한 사람을 비난하다"
+    },
+    {
+      "word": "be in cahoots with someone",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "working together or making plans together in secret",
+      "koreanMeaning": "~와 공모/결탁하다"
+    },
+    {
+      "word": "be/get in over one's head",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to be involved in something that is beyond one's capacity to deal with",
+      "koreanMeaning": "감당하지 못할 일에 연루되다"
+    },
+    {
+      "word": "blissful",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "extremely or completely happy",
+      "koreanMeaning": "더없이 행복한, 기쁨에 찬"
+    },
+    {
+      "word": "bolt",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a bright line of light that appears in the sky during a storm; a flash of lightning",
+      "koreanMeaning": "벼락, 번개"
+    },
+    {
+      "word": "bolt",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a sliding bar that is used to lock a door or window",
+      "koreanMeaning": "빗장"
+    },
+    {
+      "word": "bolt",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to move or go very suddenly and quickly from or to a particular place, position, or condition; to run away suddenly and quickly",
+      "koreanMeaning": "갑자기 달아나다"
+    },
+    {
+      "word": "botch",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [informal]",
+      "englishMeaning": "to ruin something because of carelessness or a lack of skill",
+      "koreanMeaning": "(부주의나 어설픈 솜씨로) 일을 망치다"
+    },
+    {
+      "word": "bulge",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a rounded lump on the surface of something",
+      "koreanMeaning": "불룩 튀어 나온 것"
+    },
+    {
+      "word": "bulge",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a sudden increase",
+      "koreanMeaning": "일시적 급증"
+    },
+    {
+      "word": "bulge",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to stick out in a rounded lump",
+      "koreanMeaning": "(둥글게) 툭 튀어 나오다"
+    },
+    {
+      "word": "bustle",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to move or go in a busy or hurried way",
+      "koreanMeaning": "바삐 움직이다"
+    },
+    {
+      "word": "canticle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a song that has words from the Bible and that is used in Christian church services",
+      "koreanMeaning": "찬송가, 찬가"
+    },
+    {
+      "word": "carousel",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "merry-go-round",
+      "koreanMeaning": "회전목마"
+    },
+    {
+      "word": "carousel",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a machine or device with a moving belt or part that carries things around in a circle",
+      "koreanMeaning": "회전식 컨베이어 벨트"
+    },
+    {
+      "word": "carry a torch for someone",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to continue to have romantic feelings for someone who does not love you",
+      "koreanMeaning": "짝사랑하다"
+    },
+    {
+      "word": "cashier",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to dismiss someone from the armed forces in disgrace because of a serious misdemeanour",
+      "koreanMeaning": "(군경 등에서) 징계면직하다"
+    },
+    {
+      "word": "cervical",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[technical] [medical]",
+      "englishMeaning": "of or relating to a cervix of the uterus",
+      "koreanMeaning": "자궁경부의"
+    },
+    {
+      "word": "change hands",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to go from one owner to another",
+      "koreanMeaning": "주인이 바뀌다"
+    },
+    {
+      "word": "chicanery",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [formal]",
+      "englishMeaning": "actions or statements that trick people into believing something that is not true; deception or trickery",
+      "koreanMeaning": "궤변, 책략, 교묘한 속임수"
+    },
+    {
+      "word": "churlish",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "not polite; rude",
+      "koreanMeaning": "막돼먹은, 무례한"
+    },
+    {
+      "word": "clear someone's name",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to prove that someone is not guilty of a crime",
+      "koreanMeaning": "~의 결백을 증명하다, 오명을 씻다"
+    },
+    {
+      "word": "colloquial",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "(of language) used in ordinary or familiar conversation; not formal or literary",
+      "koreanMeaning": "구어의, 구어체의, 일상적 대화체의"
+    },
+    {
+      "word": "come/fall/break apart at the seams",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to be in a very bad condition and near to failure or collapse",
+      "koreanMeaning": "(체제 또는 계획 등이) 실패로 돌아가다, 무너지다"
+    },
+    {
+      "word": "concede",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to say that you accept or do not deny the truth or existence of something; to admit something usually in an unwilling way",
+      "koreanMeaning": "인정하다, 수긍하다"
+    },
+    {
+      "word": "confide",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to tell (something that is secret or private) to someone you trust",
+      "koreanMeaning": "(비밀을) 털어놓다"
+    },
+    {
+      "word": "connote",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [formal]",
+      "englishMeaning": "(of a word) to imply or suggest (an idea or feeling) in addition to the literal or primary meaning",
+      "koreanMeaning": "(어떤 의미를) 함축하다, 내포하다"
+    },
+    {
+      "word": "cordon",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a line of people or objects that are placed around or in front of a person or place to keep people away",
+      "koreanMeaning": "(군인이나 경찰이 설치한 진입이나 진출) 저지선, 비상경계선"
+    },
+    {
+      "word": "decadence",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [disapproving]",
+      "englishMeaning": "behavior that shows low morals and a great love of pleasure, money, fame, etc.",
+      "koreanMeaning": "타락, 퇴폐"
+    },
+    {
+      "word": "decimate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to destroy a large number of plants, animals, people, etc.",
+      "koreanMeaning": "(특정 지역의 동식물 또는 사람을) 대량으로 죽이다"
+    },
+    {
+      "word": "decrepit",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "old and in bad condition or poor health",
+      "koreanMeaning": "노후한"
+    },
+    {
+      "word": "delineate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [formal]",
+      "englishMeaning": "to describe, portray, or set forth with accuracy or in detail",
+      "koreanMeaning": "(상세하게) 기술하다, 설명하다"
+    },
+    {
+      "word": "delineate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [formal]",
+      "englishMeaning": "to make the outline of something",
+      "koreanMeaning": "(선으로) 윤곽을 그리다"
+    },
+    {
+      "word": "deplorable",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "very bad in a way that causes shock, fear, or disgust; deserving to be deplored",
+      "koreanMeaning": "개탄스러운, 괘씸한, 당치도 않은"
+    },
+    {
+      "word": "dignitary",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who has a high rank or an important position",
+      "koreanMeaning": "정부 고위 관리"
+    },
     {
       "word": "dilapidated",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
-      "englishMeaning": "Having fallen into a state of disrepair or deterioration, especially through neglect",
-      "koreanMeaning": "(관리를 안 해서) 다 허물어져 가는, 낡아빠진"
+      "englishMeaning": "in very bad condition because of age or lack of care",
+      "koreanMeaning": "다 허물어져 가는, 낡아빠진"
+    },
+    {
+      "word": "disavow",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [formal]",
+      "englishMeaning": "to say that you are not responsible for something; to deny that you know about or are involved in something",
+      "koreanMeaning": "(공개적으로) 부인하다"
+    },
+    {
+      "word": "disinfect",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to clean something especially by using a chemical substance that kills all germs and bacteria",
+      "koreanMeaning": "소독/살균하다"
+    },
+    {
+      "word": "disparate",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "essentially different in kind",
+      "koreanMeaning": "이질적인"
+    },
+    {
+      "word": "dispassionate",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "not influenced or affected by emotions",
+      "koreanMeaning": "감정에 휘둘리지 않는, 공평무사한"
+    },
+    {
+      "word": "dossier",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a group of papers that contain detailed information about someone or something",
+      "koreanMeaning": "(특정 주제에 대해 자세히 조사된) 서류 및 자료 일체"
+    },
+    {
+      "word": "draft",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a version of something (such as a document) that you make before you make the final version",
+      "koreanMeaning": "초고, 초안"
+    },
+    {
+      "word": "draft",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "cool air moving in a closed space (such as a room)",
+      "koreanMeaning": "외풍"
+    },
+    {
+      "word": "dustup",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [informal]",
+      "englishMeaning": "a fight or loud argument",
+      "koreanMeaning": "소동, 소란, 싸움"
+    },
+    {
+      "word": "edifice",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [formal]",
+      "englishMeaning": "a large and usually impressive building (such as a church or government building)",
+      "koreanMeaning": "거대한 건물"
+    },
+    {
+      "word": "egress",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [formal]",
+      "englishMeaning": "a way to get out of a place or the act of leaving a place",
+      "koreanMeaning": "떠남, 나감"
+    },
+    {
+      "word": "ensue",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [formal]",
+      "englishMeaning": "to come at a later time; to happen as a result",
+      "koreanMeaning": "(일이나 결과가) 뒤따르다"
+    },
+    {
+      "word": "exacerbate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [formal]",
+      "englishMeaning": "to make (a bad situation, a problem, etc.) worse",
+      "koreanMeaning": "악화시키다"
+    },
+    {
+      "word": "fathom",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to understand the reason for something",
+      "koreanMeaning": "헤아리다, 가늠하다"
+    },
+    {
+      "word": "fetus",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a human being or animal in the later stages of development before it is born",
+      "koreanMeaning": "(대략 임신 8주 이후의) 태아"
+    },
+    {
+      "word": "figment",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "something produced by the imagination or something that does not really exist",
+      "koreanMeaning": "꾸며낸 것, 허구, 가공의 사건"
+    },
+    {
+      "word": "figure of speech",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a phrase or expression that uses words in a figurative way rather than in a plain or literal way",
+      "koreanMeaning": "비유적인 표현"
+    },
+    {
+      "word": "flatfoot",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a condition in which the arch of the instep is flattened so that the entire sole rests upon the ground",
+      "koreanMeaning": "평발"
+    },
+    {
+      "word": "flatfoot",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [slang]",
+      "englishMeaning": "a police officer",
+      "koreanMeaning": "짭새"
+    },
+    {
+      "word": "flippant",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "lacking proper respect or seriousness",
+      "koreanMeaning": "경솔하고 건방진"
+    },
+    {
+      "word": "gape",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] (gape at sb/sth)",
+      "englishMeaning": "to look at someone or something with your mouth open in surprise or wonder",
+      "koreanMeaning": "넋을 잃고 바라보다"
+    },
+    {
+      "word": "garble",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to cause a word, name, message, etc. to be unclear or confusing; to reproduce a message, sound, or transmission in a confused and distorted way",
+      "koreanMeaning": "혼동을 유발하다, 왜곡하다"
+    },
+    {
+      "word": "get in the way",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to obstruct, hinder, or interfere",
+      "koreanMeaning": "방해되다"
+    },
+    {
+      "word": "get one's head around",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to understand",
+      "koreanMeaning": "이해하다, 받아들이다"
+    },
+    {
+      "word": "get the goods on sb",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "to acquire knowledge or develop evidence that reveals the truth about someone's character or behavior, especially criminal behavior",
+      "koreanMeaning": "~의 부정행위의 증거를 잡다"
+    },
+    {
+      "word": "getup",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [informal]",
+      "englishMeaning": "an unusual outfit or costume",
+      "koreanMeaning": "(색다른) 옷차림, 복장"
+    },
+    {
+      "word": "ghastly",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "very shocking or horrible",
+      "koreanMeaning": "무시무시한, 끔찍한"
+    },
+    {
+      "word": "gird",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [literary]",
+      "englishMeaning": "to encircle or bind with a flexible band such as a belt",
+      "koreanMeaning": "둘러싸다, 묶다, 매다"
+    },
+    {
+      "word": "give sb the cold shoulder",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to treat someone in a cold and unfriendly manner",
+      "koreanMeaning": "쌀쌀맞게 대하다, 매정하게 굴다"
+    },
+    {
+      "word": "gloat",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] (about/over/at ~)",
+      "englishMeaning": "to show in an improper or selfish way that you are happy with your own success or another person's failure",
+      "koreanMeaning": "(자신의 성공에) 흡족해 하다, (남의 실패를) 고소해 하다"
+    },
+    {
+      "word": "graft",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [technical]",
+      "englishMeaning": "a part of a plant that is placed on another plant in such a way that it attaches to and grows with the plant",
+      "koreanMeaning": "접목, 접붙이기"
+    },
+    {
+      "word": "graft",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [AmE]",
+      "englishMeaning": "dishonest activity in which people with power such as political leaders use their position and influence to get money and advantages",
+      "koreanMeaning": "수뢰, 뇌물수수"
+    },
+    {
+      "word": "handiwork",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "something done by a particular person or group",
+      "koreanMeaning": "짓, 소행"
+    },
+    {
+      "word": "hark back to something",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to return to or remember something in the past",
+      "koreanMeaning": "과거에 있었던 일을 들먹이다, 예전의 것을 상기시키다"
+    },
+    {
+      "word": "have a field day",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to get a lot of pleasure and enjoyment from doing something; used especially to describe getting enjoyment from criticizing someone, making fun of someone, etc.",
+      "koreanMeaning": "(남들이 좋게 생각하지 않는 것을) 신나게 즐기다"
+    },
+    {
+      "word": "head something up",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to lead or be in charge or control of something",
+      "koreanMeaning": "(부서, 조직 등을) 이끌다, 책임지다"
+    },
+    {
+      "word": "headshrinker",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [informal] [slang] [AmE]",
+      "englishMeaning": "a clinical psychiatrist, psychologist, or psychotherapist",
+      "koreanMeaning": "정신과 의사"
+    },
+    {
+      "word": "hue",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [literary]",
+      "englishMeaning": "a color or a shade of a color",
+      "koreanMeaning": "빛깔, 색깔, 색조"
+    },
+    {
+      "word": "implicate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to show that someone or something is closely connected to or involved in something such as a crime",
+      "koreanMeaning": "(범죄 등에) 연루되었음을 보여주다, 시사하다"
+    },
+    {
+      "word": "incentivize",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to motivate or encourage someone to do something, usually by providing with an incentive",
+      "koreanMeaning": "(인센티브를 줌으로써) 장려하다"
+    },
+    {
+      "word": "inception",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [formal]",
+      "englishMeaning": "the time at which something begins",
+      "koreanMeaning": "개시, 시작"
+    },
+    {
+      "word": "insidious",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "causing harm in a way that is gradual or not easily noticed",
+      "koreanMeaning": "모르는 사이에 은밀히 진행되는"
+    },
+    {
+      "word": "insinuate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to say something, especially something bad or insulting in an indirect way",
+      "koreanMeaning": "(불쾌한 일을) 넌지시 말하다, 암시하다"
+    },
+    {
+      "word": "insubordinate",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "not obeying authority; refusing to follow orders",
+      "koreanMeaning": "반항하는, 순종하지 않는"
+    },
+    {
+      "word": "interdiction",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [AmE] [formal]",
+      "englishMeaning": "the action of intercepting and preventing the movement of a prohibited commodity or person",
+      "koreanMeaning": "(무력에 의한 이동, 수송의) 차단"
+    },
+    {
+      "word": "layaway",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [AmE]",
+      "englishMeaning": "a way of buying something in which you do not receive the thing you are buying until you have paid the full price by making small payments over a period of time",
+      "koreanMeaning": "상품 값을 일부만 내고 예약한 뒤 잔액 완불 후 수령하는 구매 방식"
+    },
+    {
+      "word": "leer",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] (at ~)",
+      "englishMeaning": "to look at someone in an evil or unpleasantly sexual way",
+      "koreanMeaning": "음흉하게 쳐다보다"
+    },
+    {
+      "word": "linger",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to stay somewhere beyond the usual or expected time",
+      "koreanMeaning": "(예상보다 오래) 남다, 남아 있다"
+    },
+    {
+      "word": "look the other way",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to ignore something that should be noticed or dealt with; to turn your attention away from something",
+      "koreanMeaning": "못 본 척 하다, 모르는 척 하다"
+    },
+    {
+      "word": "loose cannon",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who cannot be controlled and who does or says things that cause problems, embarrassment, etc., for others",
+      "koreanMeaning": "(공인이면서도) 돌출행동을 자주 하는 사람"
+    },
+    {
+      "word": "lopsided",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "with one side lower or smaller than the other",
+      "koreanMeaning": "한쪽으로 치우친, 한쪽으로 처진"
+    },
+    {
+      "word": "macabre",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "involving death or violence in a way that is strange, frightening, or unpleasant",
+      "koreanMeaning": "섬뜩한, 으스스한"
+    },
+    {
+      "word": "make someone's head swim/spin",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to make someone feel confused or dizzy",
+      "koreanMeaning": "~을 혼란스럽게 하다, 현기증이 나게 하다"
+    },
+    {
+      "word": "mangle",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to injure or damage (something or someone) severely by cutting, tearing, or crushing",
+      "koreanMeaning": "짓이기다, 심하게 훼손하다"
+    },
+    {
+      "word": "memory lapse",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a period of time when a person forgets things that he or she should have remembered",
+      "koreanMeaning": "기억력 감퇴, 망각"
+    },
+    {
+      "word": "miscreant",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [formal] [literary]",
+      "englishMeaning": "a person who does something that is illegal or morally wrong",
+      "koreanMeaning": "악한, 범법자, 불량배"
+    },
+    {
+      "word": "misnomer",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a name that is wrong or not proper or appropriate",
+      "koreanMeaning": "부적절한 명칭, 부적절한 단어"
+    },
+    {
+      "word": "mushy",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "soft and wet",
+      "koreanMeaning": "죽 같은, 질척거리는"
+    },
+    {
+      "word": "mushy",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[informal] [disapproving]",
+      "englishMeaning": "too romantic or sentimental",
+      "koreanMeaning": "지나치게 감상적인"
+    },
+    {
+      "word": "not add up",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal]",
+      "englishMeaning": "not to make sense; not to seem to be logical or true",
+      "koreanMeaning": "앞뒤가 맞지 않다, 말이 안 된다"
+    },
+    {
+      "word": "numinous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal] [literary]",
+      "englishMeaning": "having a mysterious, holy, or spiritual quality",
+      "koreanMeaning": "초자연적인, 신의 존재를 느끼게 하는"
+    },
+    {
+      "word": "on one's own recognizance",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[law]",
+      "englishMeaning": "on the basis of a promise to do what the court instructs",
+      "koreanMeaning": "법정지시이행서약을 하여"
+    },
+    {
+      "word": "on the side",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "in addition to your main job",
+      "koreanMeaning": "부업으로"
+    },
+    {
+      "word": "on the side",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "as part of a secret romantic relationship that is outside of your marriage or main romantic relationship",
+      "koreanMeaning": "몰래, 비밀스럽게"
+    },
+    {
+      "word": "on the up and up",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "[informal] [AmE]",
+      "englishMeaning": "honest and legal",
+      "koreanMeaning": "정직한, 합법적인"
+    },
+    {
+      "word": "one-horse town",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [informal] [AmE]",
+      "englishMeaning": "a very small town, especially one of a rural nature and/or offering very few or no attractions",
+      "koreanMeaning": "보잘 것 없는 촌동네"
+    },
+    {
+      "word": "onset",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[only in singular]",
+      "englishMeaning": "the beginning of something (especially something unpleasant)",
+      "koreanMeaning": "(주로 좋지 않은 일의) 시작"
+    },
+    {
+      "word": "ostensible",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "seeming or said to be true or real but very possibly not true or real",
+      "koreanMeaning": "(실제로는 그렇지 않겠지만) 표면적으로는"
+    },
+    {
+      "word": "outright",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "complete and total; not limited in any way; done, made, or given in a complete way",
+      "koreanMeaning": "완전한, 전면적인"
+    },
+    {
+      "word": "outright",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "in a full and complete way",
+      "koreanMeaning": "명백히, 완전히"
+    },
+    {
+      "word": "outright",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "quickly and completely; not gradually",
+      "koreanMeaning": "즉석에서, 즉각"
+    },
+    {
+      "word": "outright",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "in a direct and open way that does not hide anything",
+      "koreanMeaning": "노골적으로, 대놓고"
+    },
+    {
+      "word": "overarching",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal] [only before noun]",
+      "englishMeaning": "dominating or embracing all else",
+      "koreanMeaning": "(많은 것에 관련되므로) 대단히 중요한"
+    },
+    {
+      "word": "overrule",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to decide that something or someone is wrong",
+      "koreanMeaning": "기각하다"
+    },
+    {
+      "word": "ovum",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [technical]",
+      "englishMeaning": "a cell, found in females, which merges with a sperm cell to form a zygote; egg cell",
+      "koreanMeaning": "난자, 난세포"
+    },
+    {
+      "word": "patsy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [slang] [AmE]",
+      "englishMeaning": "a foolish person who is easily tricked or cheated",
+      "koreanMeaning": "봉, 호구"
+    },
+    {
+      "word": "pedantic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "excessively concerned with minor details or rules",
+      "koreanMeaning": "지나치게 세세한 것에 얽매이는, 현학적인"
+    },
+    {
+      "word": "perpetrate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [formal]",
+      "englishMeaning": "to do something that is illegal or wrong",
+      "koreanMeaning": "(범죄, 악행, 과실을) 저지르다"
+    },
+    {
+      "word": "pertain",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] (~ to)",
+      "englishMeaning": "to be appropriate, related, or applicable to; to belong to something as a part, appendage, or accessory",
+      "koreanMeaning": "관계하다, 관련되다, 속하다"
+    },
+    {
+      "word": "petrify",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to make someone very afraid",
+      "koreanMeaning": "겁에 질리게 만들다"
+    },
+    {
+      "word": "petrify",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [technical]",
+      "englishMeaning": "to slowly change something, such as wood into stone or a substance like stone over a very long period of time",
+      "koreanMeaning": "석화시키다, 경화시키다"
+    },
+    {
+      "word": "pinnacle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the best or most important part of something; the point of greatest success or achievement",
+      "koreanMeaning": "정점, 절정"
+    },
+    {
+      "word": "pinnacle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a tower on the roof of a building that comes to a narrow point at the top",
+      "koreanMeaning": "첨탑, 뾰족한 산봉우리"
+    },
+    {
+      "word": "plank",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a long, thick board that is used especially in building something",
+      "koreanMeaning": "널빤지, 나무판자"
+    },
+    {
+      "word": "plank",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "one of the official beliefs and goals of an organization (such as a political party)",
+      "koreanMeaning": "정당 등의 조직 강령"
+    },
+    {
+      "word": "pluck",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to pull something quickly to remove it",
+      "koreanMeaning": "(머리카락이나 털을) 뽑다"
+    },
+    {
+      "word": "precipitous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "very steep",
+      "koreanMeaning": "매우 가파른"
+    },
+    {
+      "word": "precipitous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "happening in a very quick and sudden way",
+      "koreanMeaning": "급작스러운"
+    },
+    {
+      "word": "precipitous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[formal]",
+      "englishMeaning": "done too quickly and without enough thought or planning",
+      "koreanMeaning": "경솔한, 무모한"
+    },
+    {
+      "word": "predisposition",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [formal]",
+      "englishMeaning": "a liability or tendency to suffer from a particular condition, hold a particular attitude, or act in a particular way",
+      "koreanMeaning": "성향, 경향, (병에 대한) 소인"
     },
     {
       "word": "protrude",
@@ -16,11 +996,62 @@
       "koreanMeaning": "튀어나오다, 돌출되다"
     },
     {
-      "word": "stowaway",
+      "word": "prowess",
       "partOfSpeech": "n.",
-      "grammarInfo": "[C]",
-      "englishMeaning": "a person who secretly boards a vehicle, such as a ship, an aircraft, etc., in order to travel without paying or being seen",
-      "koreanMeaning": "밀항자, 무임탑승자"
-    }
-  ]
-}
+      "grammarInfo": "[U] [formal]",
+      "englishMeaning": "great ability or skill",
+      "koreanMeaning": "기량, 솜씨"
+    },
+    {
+      "word": "pry",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] (pry into sth)",
+      "englishMeaning": "to try to find out about other people's private lives",
+      "koreanMeaning": "남의 사생활을 캐다, 캐묻다"
+    },
+    {
+      "word": "pull the strings",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to control someone or something often in a secret way",
+      "koreanMeaning": "배후조종하다"
+    },
+    {
+      "word": "put A off B",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to cause A to dislike B",
+      "koreanMeaning": "A에게 B에 대한 흥미를 잃게 만들다"
+    },
+    {
+      "word": "put somebody up to something",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to encourage someone to do something wrong or unwise",
+      "koreanMeaning": "~에게 ~을 하도록 부추기다"
+    },
+    {
+      "word": "quack",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [informal]",
+      "englishMeaning": "an unskillful doctor or a person who falsely claims to have medical skills",
+      "koreanMeaning": "돌팔이 의사"
+    },
+    {
+      "word": "quaint",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "having an old-fashioned or unusual quality or appearance that is usually attractive or appealing",
+      "koreanMeaning": "진기한"
+    },
+    {
+      "word": "rabid",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[disapproving]",
+      "englishMeaning": "having or expressing a very extreme opinion about or interest in something",
+      "koreanMeaning": "과격한, 극단적인"
+    },
+    {
+      "word": "rabid",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
