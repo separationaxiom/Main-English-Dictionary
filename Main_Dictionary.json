@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "words": [
     {
       "word": "abacus",
@@ -121,6 +121,20 @@
       "koreanMeaning": "~에 따르면, ~에 따라"
     },
     {
+      "word": "accuracy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the quality or state of being exact, correct, and free from mistakes",
+      "koreanMeaning": "정확성, 정확도, 정밀도"
+    },
+    {
+      "word": "accurate",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "correct and exact in every detail, without any mistakes",
+      "koreanMeaning": "정확한, 정밀한"
+    },
+    {
       "word": "accuse",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -154,6 +168,13 @@
       "grammarInfo": "[C] [U]",
       "englishMeaning": "a statement at the beginning or end of a book thanking people who helped; acceptance of the truth or existence of something",
       "koreanMeaning": "감사의 글, 인정, 승인"
+    },
+    {
+      "word": "acronym",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a word or abbreviation formed from the initial letters of other words and pronounced as a word, such as NASA or AIDS",
+      "koreanMeaning": "두문자어, 머리글자 약어"
     },
     {
       "word": "act up",
@@ -191,6 +212,13 @@
       "koreanMeaning": "보험 계리사, 계리인"
     },
     {
+      "word": "acute",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "very serious, severe, or intense; describing an angle that measures less than 90 degrees; sharp and quick to notice things",
+      "koreanMeaning": "극심한, 급성의, 예각의, 예리한"
+    },
+    {
       "word": "adamant",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -203,6 +231,20 @@
       "grammarInfo": "",
       "englishMeaning": "added, extra, or more than what was already present or expected",
       "koreanMeaning": "추가의, 부가적인"
+    },
+    {
+      "word": "adhere",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to stick firmly to a surface; to follow and obey a rule, belief, or agreement faithfully",
+      "koreanMeaning": "달라붙다, 고수하다, 충실히 따르다"
+    },
+    {
+      "word": "adjourn",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to pause or end a formal meeting, trial, or legislative session temporarily until a later time",
+      "koreanMeaning": "휴회하다, 정회하다, 연기하다"
     },
     {
       "word": "adjust",
@@ -289,6 +331,13 @@
       "koreanMeaning": "사후 세계, 내세"
     },
     {
+      "word": "aftermath",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [usually singular]",
+      "englishMeaning": "the period of time and the conditions that follow a destructive, unpleasant, or major event such as a war, storm, or accident",
+      "koreanMeaning": "여파, 결과, 뒤끝"
+    },
+    {
       "word": "afterwards",
       "partOfSpeech": "adv.",
       "grammarInfo": "",
@@ -317,6 +366,13 @@
       "koreanMeaning": "공격적인, 적극적인"
     },
     {
+      "word": "aggressor",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person, group, or country that attacks another first without being provoked",
+      "koreanMeaning": "침략자, 침략국, 가해자"
+    },
+    {
       "word": "agitator",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [disapproving]",
@@ -336,6 +392,20 @@
       "grammarInfo": "[I] [T]",
       "englishMeaning": "to have the same opinion as someone else, or to say yes to a plan or request",
       "koreanMeaning": "동의하다, 합의하다, 찬성하다"
+    },
+    {
+      "word": "agriculture",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the practice or science of farming, including cultivating soil for growing crops and raising animals for food and wool",
+      "koreanMeaning": "농업, 농학"
+    },
+    {
+      "word": "AIDS",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "Acquired Immune Deficiency Syndrome: a serious medical condition caused by the HIV virus that weakens the body's immune system",
+      "koreanMeaning": "에이즈, 후천성 면역 결핍증"
     },
     {
       "word": "airplane",
@@ -408,6 +478,13 @@
       "koreanMeaning": "동맹, 연합, 제휴"
     },
     {
+      "word": "allocate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to officially give or assign a share of money, time, space, or resources for a particular purpose",
+      "koreanMeaning": "할당하다, 배분하다"
+    },
+    {
       "word": "allow",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -464,6 +541,20 @@
       "koreanMeaning": "졸업생들, 동창생들"
     },
     {
+      "word": "amass",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to gradually collect or gather a large amount of something, such as money, wealth, or information",
+      "koreanMeaning": "모으다, 축적하다, 쌓다"
+    },
+    {
+      "word": "ambassador",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an official representative of the highest rank sent by one country to represent its government in a foreign country",
+      "koreanMeaning": "대사, 사절, 대표"
+    },
+    {
       "word": "ambiguity",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -506,6 +597,20 @@
       "koreanMeaning": "양서류"
     },
     {
+      "word": "ample",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "more than enough in size, amount, or supply; plentiful",
+      "koreanMeaning": "충분한, 풍부한, 넓은"
+    },
+    {
+      "word": "analogous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "similar or comparable in certain ways so that an analogy can be drawn between two things",
+      "koreanMeaning": "유사한, 닮은, 상응하는"
+    },
+    {
       "word": "analyst",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -520,11 +625,25 @@
       "koreanMeaning": "분석하다"
     },
     {
+      "word": "anatomy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the scientific study of the physical structure of humans, animals, and plants; the structure of a body",
+      "koreanMeaning": "해부학, 해부학적 구조"
+    },
+    {
       "word": "ancient",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "belonging to a period of history that is thousands of years in the past; very old",
       "koreanMeaning": "고대의, 아주 오래된"
+    },
+    {
+      "word": "and counting",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "used after a number or amount to show that the total is still increasing",
+      "koreanMeaning": "지금도 계속 늘고 있는 중이다, 계속 증가하고 있다"
     },
     {
       "word": "and then some",
@@ -541,6 +660,13 @@
       "koreanMeaning": "마취, 마취상태"
     },
     {
+      "word": "aneurysm",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a dangerous swelling or bulge in the wall of a blood vessel, especially an artery, that can burst",
+      "koreanMeaning": "동맥류(혈관 벽의 일부가 부풀어 오르는 병)"
+    },
+    {
       "word": "anger",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -553,6 +679,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to make someone feel angry",
       "koreanMeaning": "화나게 하다"
+    },
+    {
+      "word": "angina pectoris",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a medical condition causing severe chest pain because the heart muscle is not receiving enough oxygen-rich blood",
+      "koreanMeaning": "협심증"
     },
     {
       "word": "anguish",
@@ -653,6 +786,13 @@
       "koreanMeaning": "임명하다, 지명하다, 정하다"
     },
     {
+      "word": "apportion",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to divide and distribute something, such as seats, money, or blame, fairly among people or groups",
+      "koreanMeaning": "배분하다, 할당하다, 나누어 주다"
+    },
+    {
       "word": "appreciate",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -686,6 +826,13 @@
       "grammarInfo": "",
       "englishMeaning": "close to a particular number, time, or amount, although not completely exact; roughly",
       "koreanMeaning": "대략, 약, 거의"
+    },
+    {
+      "word": "arbitrary",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "based on personal whim, chance, or random choice rather than any reason, rule, or system",
+      "koreanMeaning": "임의적인, 제멋대로인, 독단적인"
     },
     {
       "word": "arbitrator",
@@ -772,11 +919,32 @@
       "koreanMeaning": "체포, 구속"
     },
     {
+      "word": "arrhythmia",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a medical condition in which the heart beats irregularly, too fast, or too slowly",
+      "koreanMeaning": "부정맥"
+    },
+    {
       "word": "arrival",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
       "englishMeaning": "the act of reaching a place at the end of a journey, or the introduction of something new",
       "koreanMeaning": "도착, 출현, 도래"
+    },
+    {
+      "word": "arteriosclerosis",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a disease in which the walls of the arteries become thick, hard, and narrow, restricting blood flow",
+      "koreanMeaning": "동맥 경화증"
+    },
+    {
+      "word": "artery",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "any of the thick blood vessels that carry oxygen-rich blood away from the heart to the rest of the body",
+      "koreanMeaning": "동맥, 간선 도로"
     },
     {
       "word": "artifact",
@@ -905,6 +1073,13 @@
       "koreanMeaning": "추정하다, 가정하다, (책임·역할을) 맡다"
     },
     {
+      "word": "assumption",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "something that you accept as true without proof or question; the act of taking on power or responsibility",
+      "koreanMeaning": "가정, 추정, (책임·권력의) 인수"
+    },
+    {
       "word": "assure",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -912,11 +1087,32 @@
       "koreanMeaning": "장담하다, 확신시키다, 보장하다"
     },
     {
+      "word": "asteroid",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "any of the many small rocky bodies that orbit the Sun, mainly between the orbits of Mars and Jupiter",
+      "koreanMeaning": "소행성"
+    },
+    {
+      "word": "asthma",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a medical condition of the lungs that makes breathing difficult by causing airways to narrow and swell",
+      "koreanMeaning": "천식"
+    },
+    {
       "word": "astronomy",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
       "englishMeaning": "the scientific study of the universe and of objects that exist naturally in space, such as the moon, the sun, planets, and stars",
       "koreanMeaning": "천문학"
+    },
+    {
+      "word": "astrophysics",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the branch of astronomy that uses the laws of physics and chemistry to explain the birth, life, and death of stars, planets, and galaxies",
+      "koreanMeaning": "천체물리학"
     },
     {
       "word": "at a glance",
@@ -945,6 +1141,20 @@
       "grammarInfo": "",
       "englishMeaning": "without any particular method, pattern, plan, or conscious choice",
       "koreanMeaning": "무작위로, 마구잡이로, 임의로"
+    },
+    {
+      "word": "atmosphere",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "the layer of gases surrounding the Earth or another planet; the mood or feeling in a place or situation",
+      "koreanMeaning": "대기, 공기, 분위기"
+    },
+    {
+      "word": "atom",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the smallest basic unit of a chemical element that can exist alone or combine with other atoms to form a molecule",
+      "koreanMeaning": "원자"
     },
     {
       "word": "atrocity",
@@ -1015,6 +1225,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "the group of people together in one place to watch or listen to a play, film, speech, etc.",
       "koreanMeaning": "청중, 관객"
+    },
+    {
+      "word": "auspicious",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "showing signs that something is likely to be successful and fortunate in the future",
+      "koreanMeaning": "상서로운, 길조의, 전망이 밝은"
     },
     {
       "word": "authorize",
@@ -1099,6 +1316,20 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to wait for someone or something, especially with expectation or preparation",
       "koreanMeaning": "기다리다, 대기하다"
+    },
+    {
+      "word": "axiom",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a statement or principle that is accepted as obviously true without needing proof, used as a basis for reasoning",
+      "koreanMeaning": "공리, 자명한 이치, 격언"
+    },
+    {
+      "word": "axis",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an imaginary straight line around which an object spins; a fixed reference line on a graph; a political or military alliance",
+      "koreanMeaning": "축, 중심선, 좌표축, 추축"
     },
     {
       "word": "backwater",
@@ -1206,6 +1437,13 @@
       "koreanMeaning": "장벽, 장애물, 경계"
     },
     {
+      "word": "bask",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to lie or sit enjoying pleasant warmth and light; to enjoy the attention, praise, or approval of others",
+      "koreanMeaning": "햇볕을 쬐다, (칭찬·관심 등을) 만끽하다"
+    },
+    {
       "word": "bastard",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -1239,6 +1477,13 @@
       "grammarInfo": "[informal]",
       "englishMeaning": "to blame or rebuke the wrong person",
       "koreanMeaning": "엉뚱한 사람을 비난하다"
+    },
+    {
+      "word": "be better off",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to be in a more favorable, comfortable, or wealthier situation than before or than someone else",
+      "koreanMeaning": "더 형편이 낫다, 더 유복하다, ~하는 편이 낫다"
     },
     {
       "word": "be in cahoots with someone",
@@ -1295,6 +1540,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to surround a place with an army; to cause constant trouble or difficulty for someone",
       "koreanMeaning": "포위하다, 괴롭히다, 곤경에 빠뜨리다"
+    },
+    {
+      "word": "beneficiary",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person or group that receives money, property, or advantages from something such as a will, insurance policy, or program",
+      "koreanMeaning": "수혜자, 수익자, 유산 수취인"
     },
     {
       "word": "benefit",
@@ -1381,6 +1633,34 @@
       "koreanMeaning": "10억"
     },
     {
+      "word": "billionaire",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person whose wealth, money, and property are worth at least one billion dollars, pounds, or euros",
+      "koreanMeaning": "억만장자"
+    },
+    {
+      "word": "binoculars",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[plural]",
+      "englishMeaning": "an optical instrument with two small telescopes joined together for viewing distant objects with both eyes",
+      "koreanMeaning": "쌍안경"
+    },
+    {
+      "word": "biology",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the scientific study of living organisms, including their structure, function, growth, and evolution",
+      "koreanMeaning": "생물학"
+    },
+    {
+      "word": "bipartisan",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "involving, supported by, or representing two opposing political parties",
+      "koreanMeaning": "초당파적인, 양당의"
+    },
+    {
       "word": "birthdate",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -1407,6 +1687,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a person whose job is to make and repair iron objects and horseshoes by hand",
       "koreanMeaning": "대장장이"
+    },
+    {
+      "word": "blasphemy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "words or behavior that show great disrespect toward God, a religion, or sacred things",
+      "koreanMeaning": "신성 모독, 불경한 언행"
     },
     {
       "word": "blind",
@@ -1449,6 +1736,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to surround a place, port, or country so that nothing can enter or leave",
       "koreanMeaning": "봉쇄하다, 차단하다"
+    },
+    {
+      "word": "blood vessel",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "any of the tubes, such as an artery, vein, or capillary, through which blood flows in the body",
+      "koreanMeaning": "혈관"
     },
     {
       "word": "bluntly",
@@ -1542,6 +1836,20 @@
       "koreanMeaning": "(부주의나 어설픈 솜씨로) 일을 망치다"
     },
     {
+      "word": "boundary",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a real or imaginary line that marks the edge or limit of an area, country, or acceptable behavior",
+      "koreanMeaning": "경계, 경계선, 한계"
+    },
+    {
+      "word": "bounty",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "money offered as a reward for catching or killing a criminal or dangerous animal; generous abundance",
+      "koreanMeaning": "현상금, 포상금, 풍부함"
+    },
+    {
       "word": "bowel",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -1591,6 +1899,20 @@
       "koreanMeaning": "양조주, 끓인 음료, 혼합물"
     },
     {
+      "word": "bribe",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "money or a valuable gift offered to someone to persuade them to do something dishonest or illegal",
+      "koreanMeaning": "뇌물"
+    },
+    {
+      "word": "bribe",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to illegally give money or a gift to someone in order to influence their actions or decisions",
+      "koreanMeaning": "뇌물을 주다, 매수하다"
+    },
+    {
       "word": "brim with",
       "partOfSpeech": "phrV.",
       "grammarInfo": "",
@@ -1619,6 +1941,13 @@
       "koreanMeaning": "중개회사, 중개업, 중개 수수료"
     },
     {
+      "word": "bronchitis",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "an illness in which the bronchial tubes carrying air to the lungs become inflamed and cause coughing",
+      "koreanMeaning": "기관지염"
+    },
+    {
       "word": "brood",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -1633,6 +1962,27 @@
       "koreanMeaning": "깊이 생각에 잠기다, 곰곰이 고민하다, (알을) 품다"
     },
     {
+      "word": "bruise",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a dark blue or purple mark on the skin caused by a blow or fall that breaks small blood vessels under the surface",
+      "koreanMeaning": "멍, 타박상"
+    },
+    {
+      "word": "bruise",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to cause a bruise on the skin or damage fruit so it becomes soft and discolored; to hurt someone's feelings",
+      "koreanMeaning": "멍들게 하다, 멍이 들다, (감정을) 상하게 하다"
+    },
+    {
+      "word": "brush up",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to quickly review and practice a skill or knowledge that you have not used for some time",
+      "koreanMeaning": "복습하다, 다시 닦다, 연마하다"
+    },
+    {
       "word": "brute",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -1645,6 +1995,20 @@
       "grammarInfo": "[only before noun]",
       "englishMeaning": "involving only physical strength and force rather than thought or intelligence",
       "koreanMeaning": "짐승 같은, 무지막지한, 순전한 완력의"
+    },
+    {
+      "word": "budget",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a detailed plan showing how much money a person, company, or government will earn and how it will be spent",
+      "koreanMeaning": "예산, 예산안, 비용"
+    },
+    {
+      "word": "budget",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to carefully plan and control the amount of money or time you will spend on something",
+      "koreanMeaning": "예산을 세우다, (시간·돈을) 배정하다"
     },
     {
       "word": "bulge",
@@ -1717,6 +2081,13 @@
       "koreanMeaning": "그런데(화제를 바꿀 때 씀)"
     },
     {
+      "word": "by-product",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a secondary substance produced during the manufacture of something else; an unexpected result of an action or process",
+      "koreanMeaning": "부산물, 부수적 결과"
+    },
+    {
       "word": "bypass",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -1729,6 +2100,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a road built around a town or city to allow traffic to avoid the center; a surgical operation to improve blood flow",
       "koreanMeaning": "우회 도로, 우회 수술"
+    },
+    {
+      "word": "bystander",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who happens to be near an accident or event and sees it happen without taking part in it",
+      "koreanMeaning": "구경꾼, 방관자, 행인"
     },
     {
       "word": "calamity",
@@ -1778,6 +2156,27 @@
       "grammarInfo": "[C]",
       "englishMeaning": "any of the smallest blood vessels in the body connecting arteries and veins, or a very thin tube",
       "koreanMeaning": "모세혈관, 모세관"
+    },
+    {
+      "word": "capital",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "the most important city where the central government of a country is located; wealth or money used to start a business or invest; a large letter",
+      "koreanMeaning": "수도, 자본, 자본금, 대문자"
+    },
+    {
+      "word": "capital",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "involving punishment by death; written in large letters; relating to financial wealth",
+      "koreanMeaning": "사형에 해당하는, 대문자의, 자본의"
+    },
+    {
+      "word": "capitalism",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "an economic and political system in which a country's trade and industry are controlled by private owners for profit rather than by the state",
+      "koreanMeaning": "자본주의"
     },
     {
       "word": "capitol",
@@ -1836,11 +2235,25 @@
       "koreanMeaning": "(군경 등에서) 징계면직하다"
     },
     {
+      "word": "casualty",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who is killed or seriously injured in a war, battle, or accident",
+      "koreanMeaning": "사상자, 피해자, 사고"
+    },
+    {
       "word": "catalysis",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
       "englishMeaning": "the process of speeding up a chemical reaction by adding a substance that is not consumed in the reaction",
       "koreanMeaning": "촉매 작용"
+    },
+    {
+      "word": "catastrophe",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a sudden event that causes widespread destruction, suffering, or failure; a major disaster",
+      "koreanMeaning": "대재앙, 참사, 파국"
     },
     {
       "word": "cathedral",
@@ -1885,11 +2298,32 @@
       "koreanMeaning": "중앙의, 중심적인, 가장 중요한"
     },
     {
+      "word": "centrifugal force",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "an apparent outward force that seems to push a rotating object away from the center of rotation",
+      "koreanMeaning": "원심력"
+    },
+    {
+      "word": "centripetal",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "moving or directed toward a center or axis, especially the force keeping an object moving in a curved path",
+      "koreanMeaning": "구심성의, 중심으로 향하는"
+    },
+    {
       "word": "century",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
       "englishMeaning": "a period of 100 years",
       "koreanMeaning": "세기, 100년"
+    },
+    {
+      "word": "cerebellum",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the part of the brain at the back of the skull that coordinates muscle movements and maintains balance",
+      "koreanMeaning": "소뇌"
     },
     {
       "word": "certificate",
@@ -1983,6 +2417,13 @@
       "koreanMeaning": "궤변, 책략, 교묘한 속임수"
     },
     {
+      "word": "chronic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "continuing or occurring again and again for a long time, especially of an illness or problem",
+      "koreanMeaning": "만성의, 만성적인, 고질적인"
+    },
+    {
       "word": "chronological",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -1990,11 +2431,32 @@
       "koreanMeaning": "연대순의, 시간 순서에 따른"
     },
     {
+      "word": "chuckle",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to laugh quietly or softly, especially to yourself because you are amused",
+      "koreanMeaning": "킬킬 웃다, 빙그레 웃다"
+    },
+    {
+      "word": "chuckle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a quiet, soft, amused laugh",
+      "koreanMeaning": "킬킬거리는 웃음, 빙그레 웃음"
+    },
+    {
       "word": "churlish",
       "partOfSpeech": "adj.",
       "grammarInfo": "[formal]",
       "englishMeaning": "not polite; rude",
       "koreanMeaning": "막돼먹은, 무례한"
+    },
+    {
+      "word": "CIA",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "Central Intelligence Agency: the US government agency responsible for gathering and analyzing foreign intelligence",
+      "koreanMeaning": "미국 중앙정보국"
     },
     {
       "word": "circumstance",
@@ -2081,6 +2543,13 @@
       "koreanMeaning": "영리한, 똑똑한, 기발한"
     },
     {
+      "word": "cliché",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a phrase, remark, or idea that has been used so often that it is no longer original or interesting",
+      "koreanMeaning": "진부한 표현, 상투적인 문구"
+    },
+    {
       "word": "cliff",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -2109,6 +2578,13 @@
       "koreanMeaning": "가까운 곳에, 쉽게 갈 수 있는 곳에, 임박한"
     },
     {
+      "word": "cloth",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "woven or knitted material made from cotton, wool, silk, or synthetic fibers; a piece of fabric used for cleaning or covering",
+      "koreanMeaning": "천, 직물, 헝겊"
+    },
+    {
       "word": "clutch",
       "partOfSpeech": "v.",
       "grammarInfo": "[T] [I]",
@@ -2121,6 +2597,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a tight grip or hold; a device in a vehicle that connects and disconnects the engine from the wheels",
       "koreanMeaning": "움켜쥠, 손아귀, 클러치"
+    },
+    {
+      "word": "coarse",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "rough and not smooth or soft to the touch; consisting of large grains; rude and offensive in manner or speech",
+      "koreanMeaning": "거친, 굵은, 상스러운"
+    },
+    {
+      "word": "coefficient",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a number placed before a variable in algebra, or a constant value measuring a physical property such as friction",
+      "koreanMeaning": "계수, 율"
     },
     {
       "word": "coercion",
@@ -2158,6 +2648,13 @@
       "koreanMeaning": "대학, 단과대학"
     },
     {
+      "word": "collision",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "an accident in which two or more moving objects or vehicles crash into each other; a strong disagreement",
+      "koreanMeaning": "충돌, 부딪침, 대립"
+    },
+    {
       "word": "colloquial",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -2179,6 +2676,13 @@
       "koreanMeaning": "식민지, 군집, 집단"
     },
     {
+      "word": "combustion",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the chemical process of burning in which a substance reacts rapidly with oxygen and produces heat and light",
+      "koreanMeaning": "연소, 불탐"
+    },
+    {
       "word": "come/fall/break apart at the seams",
       "partOfSpeech": "idm.",
       "grammarInfo": "[informal]",
@@ -2193,11 +2697,39 @@
       "koreanMeaning": "시작하다, 개시하다"
     },
     {
+      "word": "commendable",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "deserving praise, approval, and admiration",
+      "koreanMeaning": "칭찬할 만한, 훌륭한"
+    },
+    {
       "word": "commercial",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "related to buying and selling goods and services for profit",
       "koreanMeaning": "상업의, 상업적인, 영리 목적의"
+    },
+    {
+      "word": "committee",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a group of people chosen from a larger organization to make decisions, plans, or reports on a particular subject",
+      "koreanMeaning": "위원회"
+    },
+    {
+      "word": "common sense",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the basic ability to perceive, understand, and judge things practically in a way shared by most people",
+      "koreanMeaning": "상식, 분별력"
+    },
+    {
+      "word": "communism",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a political and economic system in which all property is owned by the community and each person contributes and receives according to their ability and needs",
+      "koreanMeaning": "공산주의"
     },
     {
       "word": "community",
@@ -2368,6 +2900,13 @@
       "koreanMeaning": "혼합물, 조합물, 만들어 낸 이야기"
     },
     {
+      "word": "concurrence",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "agreement in opinion or decision; the fact of two or more events happening at the same time",
+      "koreanMeaning": "동의, 찬성, 일치, 동시 발생"
+    },
+    {
       "word": "concurrent",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -2375,11 +2914,25 @@
       "koreanMeaning": "동시에 발생하는, 병행하는, 일치하는"
     },
     {
+      "word": "concussion",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a temporary brain injury caused by a hard blow or violent shaking of the head",
+      "koreanMeaning": "뇌진탕"
+    },
+    {
       "word": "condemnation",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
       "englishMeaning": "an expression of very strong disapproval or moral criticism",
       "koreanMeaning": "비난, 규탄, 유죄 판결"
+    },
+    {
+      "word": "confer",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to officially give someone a title, degree, honor, or right; to discuss something with others before making a decision",
+      "koreanMeaning": "수여하다, 부여하다, 의논하다, 협의하다"
     },
     {
       "word": "confide",
@@ -2394,6 +2947,13 @@
       "grammarInfo": "[U]",
       "englishMeaning": "a feeling of trust in someone's abilities, qualities, or judgment; belief in yourself",
       "koreanMeaning": "자신감, 신뢰, 확신"
+    },
+    {
+      "word": "configuration",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "the way in which the parts of something are arranged, connected, or set up to work together",
+      "koreanMeaning": "배치, 배열, 구조, 환경 설정"
     },
     {
       "word": "confinement",
@@ -2438,6 +2998,13 @@
       "koreanMeaning": "혼란, 혼동, 당황"
     },
     {
+      "word": "Congress",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[singular] [U]",
+      "englishMeaning": "the elected national lawmaking body of the United States, consisting of the Senate and the House of Representatives",
+      "koreanMeaning": "미국 의회, 연방 의회"
+    },
+    {
       "word": "conjugate",
       "partOfSpeech": "v.",
       "grammarInfo": "[T] [I]",
@@ -2464,6 +3031,13 @@
       "grammarInfo": "[C] [U]",
       "englishMeaning": "the act of taking control of a country, city, or people by military force",
       "koreanMeaning": "정복, 극복"
+    },
+    {
+      "word": "consecutive",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "following one after another continuously in order without any break or interruption",
+      "koreanMeaning": "연속적인, 연이은"
     },
     {
       "word": "consent",
@@ -2513,6 +3087,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to be the parts that form something; to be considered as something",
       "koreanMeaning": "구성하다, 이루다, ~로 여겨지다"
+    },
+    {
+      "word": "constitution",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "the system of fundamental laws and principles according to which a country or organization is governed; a person's physical health and condition",
+      "koreanMeaning": "헌법, 구성, 체질"
     },
     {
       "word": "constraint",
@@ -2613,11 +3194,32 @@
       "koreanMeaning": "전환하다, 바꾸다, 개조하다"
     },
     {
+      "word": "convertible bond",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a corporate bond that pays fixed interest and can be exchanged by the holder for a predetermined number of shares of the company's stock",
+      "koreanMeaning": "전환사채"
+    },
+    {
       "word": "convince",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
       "englishMeaning": "to make someone believe that something is true or right; to persuade someone to do something",
       "koreanMeaning": "납득시키다, 확신시키다, 설득하다"
+    },
+    {
+      "word": "convoy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a group of vehicles or ships traveling together, especially for protection or support",
+      "koreanMeaning": "호송대, 수송 선단, 차량 행렬"
+    },
+    {
+      "word": "convoy",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to travel alongside a group of vehicles or ships in order to protect them",
+      "koreanMeaning": "호송하다, 호위하다"
     },
     {
       "word": "cooperation",
@@ -2639,6 +3241,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "one of a set of numbers used to show the exact position of a point on a map or graph",
       "koreanMeaning": "좌표"
+    },
+    {
+      "word": "copper",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a soft, reddish-brown metallic chemical element that conducts heat and electricity very well",
+      "koreanMeaning": "구리, 동"
     },
     {
       "word": "cordon",
@@ -2667,6 +3276,34 @@
       "grammarInfo": "[C]",
       "englishMeaning": "the most important part of a plan, idea, or system on which everything else depends",
       "koreanMeaning": "초석, 토대, 주춧돌"
+    },
+    {
+      "word": "corollary",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a statement or proposition that follows directly and easily from one that has already been proved; a natural consequence",
+      "koreanMeaning": "따름정리, 필연적 결과"
+    },
+    {
+      "word": "coronary",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "relating to the heart or the arteries that supply blood directly to the heart muscle",
+      "koreanMeaning": "심장의, 관상 동맥의"
+    },
+    {
+      "word": "coronary thrombosis",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the formation of a blood clot inside a coronary artery that blocks blood flow to the heart",
+      "koreanMeaning": "심장동맥혈전증, 관상동맥혈전증"
+    },
+    {
+      "word": "coroner",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a public official whose job is to investigate the cause of any sudden, violent, or suspicious death",
+      "koreanMeaning": "검시관"
     },
     {
       "word": "corpse",
@@ -2746,6 +3383,13 @@
       "koreanMeaning": "경로, 진행 방향"
     },
     {
+      "word": "covalent bond",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a chemical bond formed when two atoms share one or more pairs of electrons",
+      "koreanMeaning": "공유 결합"
+    },
+    {
       "word": "cove",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -2758,6 +3402,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a person who is not brave and is easily frightened by danger, pain, or difficult situations",
       "koreanMeaning": "겁쟁이, 비겁자"
+    },
+    {
+      "word": "cramp",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a sudden, painful tightening of a muscle that cannot be controlled; severe abdominal pain",
+      "koreanMeaning": "쥐, 경련, 복통"
+    },
+    {
+      "word": "cramp",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to restrict the movement, growth, or development of someone or something; to suffer a muscle cramp",
+      "koreanMeaning": "제한하다, 방해하다, 쥐가 나다"
     },
     {
       "word": "crash-land",
@@ -2879,6 +3537,27 @@
       "koreanMeaning": "빵 껍질, 지각, 딱딱한 표면"
     },
     {
+      "word": "cuddle",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to hold someone or something closely and affectionately in your arms",
+      "koreanMeaning": "꼭 껴안다, 웅크리고 눕다"
+    },
+    {
+      "word": "cuddle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an affectionate, warm hug or embrace",
+      "koreanMeaning": "포옹, 꼭 껴안기"
+    },
+    {
+      "word": "cuddly",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "soft, warm, and pleasant to hold and hug, such as a stuffed toy or small animal",
+      "koreanMeaning": "꼭 껴안고 싶은, 포근한, 귀여운"
+    },
+    {
       "word": "culpability",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -2961,6 +3640,20 @@
       "grammarInfo": "[U]",
       "englishMeaning": "the legal punishment of being killed for committing a very serious crime",
       "koreanMeaning": "사형, 사형 제도"
+    },
+    {
+      "word": "debate",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a formal discussion or public argument in which people express opposing views on a subject",
+      "koreanMeaning": "토론, 논쟁, 논의"
+    },
+    {
+      "word": "debate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to discuss a subject formally with others who have different opinions, or to think carefully before deciding",
+      "koreanMeaning": "토론하다, 논쟁하다, 숙고하다"
     },
     {
       "word": "debris",
@@ -3047,6 +3740,13 @@
       "koreanMeaning": "해독하다, 암호를 풀다"
     },
     {
+      "word": "decompose",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to decay and break down naturally into simpler chemical substances, or to break something down into smaller parts",
+      "koreanMeaning": "부패하다, 썩다, 분해하다"
+    },
+    {
       "word": "decrepit",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -3094,6 +3794,13 @@
       "grammarInfo": "[T] [I]",
       "englishMeaning": "to protect someone or something from attack, harm, or criticism",
       "koreanMeaning": "방어하다, 지키다, 옹호하다"
+    },
+    {
+      "word": "defendant",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person, company, or institution accused of a crime or sued in a court of law",
+      "koreanMeaning": "피고, 피고인"
     },
     {
       "word": "defile",
@@ -3150,6 +3857,13 @@
       "grammarInfo": "",
       "englishMeaning": "causing harm, damage, or an undesirable effect",
       "koreanMeaning": "해로운, 유해한"
+    },
+    {
+      "word": "deliberately",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "done in a planned, conscious, and intentional way rather than by accident",
+      "koreanMeaning": "의도적으로, 고의로, 신중하게"
     },
     {
       "word": "delineate",
@@ -3227,6 +3941,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "the hidden home of a wild animal such as a lion or fox; a quiet private room or secret hiding place",
       "koreanMeaning": "(야생 동물의) 굴, 소굴, 아늑한 개인 방"
+    },
+    {
+      "word": "denominator",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the number below the line in a fraction that shows how many equal parts the whole is divided into; a shared characteristic",
+      "koreanMeaning": "분모, 공통 분모(특성)"
+    },
+    {
+      "word": "dentistry",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the medical science and profession concerned with the care, treatment, and prevention of diseases of the teeth and gums",
+      "koreanMeaning": "치과학, 치의학, 치과 진료"
     },
     {
       "word": "department",
@@ -3425,6 +4153,13 @@
       "koreanMeaning": "독재자"
     },
     {
+      "word": "dictatorship",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "government by a ruler who has complete and unlimited power over a country, often gained and kept by force",
+      "koreanMeaning": "독재, 독재 정치, 독재 국가"
+    },
+    {
       "word": "dignitary",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -3579,6 +4314,13 @@
       "koreanMeaning": "소독/살균하다"
     },
     {
+      "word": "disorderly",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "unruly, noisy, and disrupting public peace or order; messy and untidy",
+      "koreanMeaning": "무질서한, 난폭한, 소란스러운, 어지러운"
+    },
+    {
       "word": "disparate",
       "partOfSpeech": "adj.",
       "grammarInfo": "[formal]",
@@ -3591,6 +4333,13 @@
       "grammarInfo": "",
       "englishMeaning": "not influenced or affected by emotions",
       "koreanMeaning": "감정에 휘둘리지 않는, 공평무사한"
+    },
+    {
+      "word": "disperse",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to separate and move away in different directions, or to make a crowd or group scatter",
+      "koreanMeaning": "흩어지다, 해산하다, 분산시키다"
     },
     {
       "word": "disregard",
@@ -3649,6 +4398,13 @@
       "koreanMeaning": "구별하다, 식별하다, 두드러지게 하다"
     },
     {
+      "word": "distort",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to twist or change the shape, appearance, or sound of something; to report facts or ideas inaccurately so they mislead people",
+      "koreanMeaning": "왜곡하다, 뒤틀다, 찌그러뜨리다"
+    },
+    {
       "word": "distract",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -3698,6 +4454,13 @@
       "koreanMeaning": "박사학위논문"
     },
     {
+      "word": "domestic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "relating to one's own country rather than foreign nations; relating to the home, family, or household; tame rather than wild",
+      "koreanMeaning": "국내의, 가정의, 길들여진"
+    },
+    {
       "word": "dominion",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
@@ -3710,6 +4473,13 @@
       "grammarInfo": "",
       "englishMeaning": "not active or growing now, but able to become active or grow later",
       "koreanMeaning": "휴면기의, 잠자는, 활동을 중단한"
+    },
+    {
+      "word": "dormitory",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a large building at a school, college, or university where students live and sleep",
+      "koreanMeaning": "기숙사"
     },
     {
       "word": "dossier",
@@ -3754,6 +4524,13 @@
       "koreanMeaning": "익사하다, 익사시키다, 물에 잠기다"
     },
     {
+      "word": "due process",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the legal requirement that the state must respect all legal rights owed to a person and follow fair, established procedures",
+      "koreanMeaning": "적법절차"
+    },
+    {
       "word": "duress",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -3789,11 +4566,32 @@
       "koreanMeaning": "엿듣다, 도청하다"
     },
     {
+      "word": "eccentric",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "behaving in a strange, unusual, or unconventional way that differs from normal behavior",
+      "koreanMeaning": "기이한, 별난, 괴짜의"
+    },
+    {
+      "word": "eccentric",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who has unusual habits, opinions, or behavior",
+      "koreanMeaning": "괴짜, 기인"
+    },
+    {
       "word": "economics",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
       "englishMeaning": "the study of how a society organizes its money, trade, and industry",
       "koreanMeaning": "경제학"
+    },
+    {
+      "word": "economist",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an expert who studies or writes about economics and how money, industry, and trade are organized",
+      "koreanMeaning": "경제학자"
     },
     {
       "word": "economy",
@@ -3803,11 +4601,39 @@
       "koreanMeaning": "경제, 절약"
     },
     {
+      "word": "edict",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an official order, decree, or law issued by a king, government, or person in authority",
+      "koreanMeaning": "칙령, 포고령, 명령"
+    },
+    {
       "word": "edifice",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [formal]",
       "englishMeaning": "a large and usually impressive building (such as a church or government building)",
       "koreanMeaning": "거대한 건물"
+    },
+    {
+      "word": "effective",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "successful in producing a desired or intended result; coming into official operation",
+      "koreanMeaning": "효과적인, 유능한, 발효되는"
+    },
+    {
+      "word": "effectively",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "in a way that produces a successful or desired result; in reality or actually",
+      "koreanMeaning": "효과적으로, 실질적으로, 사실상"
+    },
+    {
+      "word": "efficiency",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the ability to do something well and produce results without wasting time, energy, or resources",
+      "koreanMeaning": "효율, 효율성, 능률"
     },
     {
       "word": "efficient",
@@ -3845,6 +4671,20 @@
       "koreanMeaning": "상세히 설명하다, 다듬다"
     },
     {
+      "word": "elastic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "able to stretch and return easily to its original shape or size; flexible and able to adapt to changes",
+      "koreanMeaning": "탄력 있는, 신축성 있는, 융통성 있는"
+    },
+    {
+      "word": "elastic",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "cloth or a band containing rubber that stretches easily and springs back into shape",
+      "koreanMeaning": "고무줄, 탄성 직물"
+    },
+    {
       "word": "election",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -3857,6 +4697,13 @@
       "grammarInfo": "",
       "englishMeaning": "relating to the combined electric and magnetic forces produced by electric currents",
       "koreanMeaning": "전자기의, 전자기력의"
+    },
+    {
+      "word": "electron",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a very small negatively charged particle that moves around the nucleus of an atom",
+      "koreanMeaning": "전자"
     },
     {
       "word": "element",
@@ -3885,6 +4732,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a magical liquid believed to cure all illnesses or grant eternal life; a medicinal solution",
       "koreanMeaning": "만병통치약, 불로장생약, 엘릭서"
+    },
+    {
+      "word": "ellipse",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a regular oval shape, like a circle that has been stretched or flattened",
+      "koreanMeaning": "타원"
     },
     {
       "word": "emanation",
@@ -3934,6 +4788,27 @@
       "grammarInfo": "[I]",
       "englishMeaning": "to come out from a hidden or dark place; to become known or appear",
       "koreanMeaning": "나타나다, 드러나다, 부상하다"
+    },
+    {
+      "word": "emergency",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a sudden, serious, and dangerous event or situation that requires immediate action",
+      "koreanMeaning": "비상사태, 응급 상황, 위급"
+    },
+    {
+      "word": "emergency",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "intended for use or action during a sudden crisis or urgent situation",
+      "koreanMeaning": "비상의, 응급의, 긴급한"
+    },
+    {
+      "word": "emissary",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person sent on a special official mission to deliver a message or represent a government or leader",
+      "koreanMeaning": "사절, 특사, 밀사"
     },
     {
       "word": "emit",
@@ -4039,6 +4914,20 @@
       "grammarInfo": "[I]",
       "englishMeaning": "to try very hard to do or achieve something",
       "koreanMeaning": "노력하다, 애쓰다"
+    },
+    {
+      "word": "endocrine",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "relating to glands that release hormones directly into the bloodstream to regulate body functions",
+      "koreanMeaning": "내분비의, 내분비선의"
+    },
+    {
+      "word": "endocrine",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a hormone secreted by an endocrine gland, or the endocrine system itself",
+      "koreanMeaning": "내분비, 호르몬"
     },
     {
       "word": "endowment",
@@ -4160,6 +5049,62 @@
       "koreanMeaning": "효소"
     },
     {
+      "word": "epidemic",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a sudden, rapid spread of an infectious disease affecting many people in a community or region at the same time",
+      "koreanMeaning": "전염병, 유행병, 급속한 확산"
+    },
+    {
+      "word": "epidemic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "spreading rapidly and affecting a very large number of people within a short period",
+      "koreanMeaning": "전염성의, 유행성의, 만연하는"
+    },
+    {
+      "word": "epilepsy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a neurological disorder of the brain that causes repeated sudden seizures or loss of consciousness",
+      "koreanMeaning": "뇌전증, 간질"
+    },
+    {
+      "word": "epileptic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "relating to or caused by epilepsy",
+      "koreanMeaning": "뇌전증의, 간질의"
+    },
+    {
+      "word": "epileptic",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who suffers from epilepsy",
+      "koreanMeaning": "뇌전증 환자, 간질 환자"
+    },
+    {
+      "word": "equilateral triangle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a triangle in which all three sides are equal in length and all three angles measure 60 degrees",
+      "koreanMeaning": "정삼각형"
+    },
+    {
+      "word": "equilibrium",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a state of physical balance in which opposing forces are equal; a calm, balanced state of mind",
+      "koreanMeaning": "평형, 균형, 마음의 평정"
+    },
+    {
+      "word": "equilibrium",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a state of balance between opposing forces or influences, such as supply and demand in economics",
+      "koreanMeaning": "균형, 평형, 안정 상태"
+    },
+    {
       "word": "equipment",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -4228,6 +5173,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a person, vehicle, or group of guards that travels with someone to protect or guide them",
       "koreanMeaning": "호위대, 동행자"
+    },
+    {
+      "word": "esophagus",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the muscular tube through which food passes from the throat down into the stomach",
+      "koreanMeaning": "식도"
     },
     {
       "word": "esoteric",
@@ -4328,11 +5280,32 @@
       "koreanMeaning": "악, 사악함, 해악"
     },
     {
+      "word": "evoke",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to bring a strong feeling, memory, or image into someone's mind",
+      "koreanMeaning": "(감정·기억 등을) 불러일으키다, 환기하다"
+    },
+    {
       "word": "evolve",
       "partOfSpeech": "v.",
       "grammarInfo": "[I] [T]",
       "englishMeaning": "to develop gradually over time, especially from a simple to a more complex form",
       "koreanMeaning": "진화하다, 서서히 발전하다"
+    },
+    {
+      "word": "ex post facto",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "having retroactive legal force or effect, especially making an act a crime after it was already committed",
+      "koreanMeaning": "소급효가 있는, 사후의"
+    },
+    {
+      "word": "ex post facto",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "after the event has happened; retroactively",
+      "koreanMeaning": "소급하여, 사후에"
     },
     {
       "word": "exacerbate",
@@ -4347,6 +5320,13 @@
       "grammarInfo": "",
       "englishMeaning": "completely accurately; in every detail",
       "koreanMeaning": "정확히, 딱, 틀림없이"
+    },
+    {
+      "word": "exaggerate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to make something seem larger, better, worse, or more important than it really is",
+      "koreanMeaning": "과장하다, 지나치게 강조하다"
     },
     {
       "word": "example",
@@ -4384,6 +5364,13 @@
       "koreanMeaning": "초과의, 여분의"
     },
     {
+      "word": "excretion",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the process of removing waste matter from the body of a living organism",
+      "koreanMeaning": "배설, 배설물"
+    },
+    {
       "word": "execute",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -4410,6 +5397,20 @@
       "grammarInfo": "[U] [C]",
       "englishMeaning": "the act of increasing in size, number, or importance",
       "koreanMeaning": "확장, 팽창, 확대"
+    },
+    {
+      "word": "expel",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to officially force someone to leave a school, organization, or country; to push air or liquid out forcefully",
+      "koreanMeaning": "제명하다, 추방하다, 퇴학시키다, 배출하다"
+    },
+    {
+      "word": "expenditure",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the total amount of money, time, or energy spent on something",
+      "koreanMeaning": "지출, 비용, 소비"
     },
     {
       "word": "expert",
@@ -4440,6 +5441,13 @@
       "koreanMeaning": "설명하다, 해명하다"
     },
     {
+      "word": "explicit",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "stated clearly, directly, and in full detail, leaving no room for confusion or doubt",
+      "koreanMeaning": "명시적인, 명백한, 노골적인"
+    },
+    {
       "word": "exploit",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -4466,6 +5474,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to show something that is usually hidden; to put someone in a situation where they are not protected from something",
       "koreanMeaning": "드러내다, 폭로하다, 노출시키다"
+    },
+    {
+      "word": "extraordinary",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "very unusual, remarkable, or surprising; far greater than what is ordinary",
+      "koreanMeaning": "비범한, 놀라운, 기이한, 특별한"
     },
     {
       "word": "extreme",
@@ -4529,6 +5544,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to understand the reason for something",
       "koreanMeaning": "헤아리다, 가늠하다"
+    },
+    {
+      "word": "FBI",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "Federal Bureau of Investigation: the main national law enforcement and domestic intelligence agency of the United States",
+      "koreanMeaning": "미국 연방수사국"
     },
     {
       "word": "feat",
@@ -4874,6 +5896,20 @@
       "koreanMeaning": "담보권 행사, 압류"
     },
     {
+      "word": "foremost",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "most important, famous, or advanced in position, rank, or quality",
+      "koreanMeaning": "가장 중요한, 최고의, 맨 앞의"
+    },
+    {
+      "word": "foremost",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "in the first or most important place, especially in the phrase 'first and foremost'",
+      "koreanMeaning": "무엇보다도, 가장 먼저"
+    },
+    {
       "word": "forfeiture",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
@@ -4937,6 +5973,41 @@
       "koreanMeaning": "거금, 재산, 운, 행운"
     },
     {
+      "word": "foster",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to take care of and raise a child who is not legally yours for a period of time; to encourage the development of an idea or skill",
+      "koreanMeaning": "아이를 위탁 양육하다, 기르다, 촉진하다, 육성하다"
+    },
+    {
+      "word": "foster",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "providing or receiving parental care in a family that is not related by birth or adoption",
+      "koreanMeaning": "위탁의, 수양의"
+    },
+    {
+      "word": "fracture",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a break or crack in a bone or a hard material such as rock",
+      "koreanMeaning": "골절, 균열, 파열"
+    },
+    {
+      "word": "fracture",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to break or crack a bone or hard surface, or to split a group into opposing parts",
+      "koreanMeaning": "골절되다, 부러뜨리다, 분열시키다"
+    },
+    {
+      "word": "fragile",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "easily broken, damaged, or destroyed; delicate and weak",
+      "koreanMeaning": "깨지기 쉬운, 부서지기 쉬운, 연약한"
+    },
+    {
       "word": "frankly",
       "partOfSpeech": "adv.",
       "grammarInfo": "",
@@ -4970,6 +6041,13 @@
       "grammarInfo": "",
       "englishMeaning": "happening or doing something often",
       "koreanMeaning": "빈번한, 잦은"
+    },
+    {
+      "word": "friction",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the resistance force created when two surfaces rub against each other; disagreement or conflict between people",
+      "koreanMeaning": "마찰, 마찰력, 불화"
     },
     {
       "word": "fringe",
@@ -5056,6 +6134,13 @@
       "koreanMeaning": "기능하다, 작동하다"
     },
     {
+      "word": "functional",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "designed to be practical and useful rather than attractive; working properly and able to perform its task",
+      "koreanMeaning": "기능적인, 실용적인, 작동하는"
+    },
+    {
       "word": "fund",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -5068,6 +6153,20 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to provide money for an activity, organization, or event",
       "koreanMeaning": "자금을 대다, 후원하다"
+    },
+    {
+      "word": "fundamental",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "forming the base, core, or most essential part from which everything else develops",
+      "koreanMeaning": "근본적인, 기본적인, 필수적인"
+    },
+    {
+      "word": "fundamental",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a central or primary rule, principle, or skill on which something is based, usually used in the plural",
+      "koreanMeaning": "기본 원칙, 기초, 핵심"
     },
     {
       "word": "funeral",
@@ -5112,6 +6211,13 @@
       "koreanMeaning": "미래의, 장래의"
     },
     {
+      "word": "gallbladder",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a small pear-shaped organ under the liver that stores bile produced by the liver to help digest fats",
+      "koreanMeaning": "쓸개, 담낭"
+    },
+    {
       "word": "gamble",
       "partOfSpeech": "v.",
       "grammarInfo": "[I] [T]",
@@ -5152,6 +6258,13 @@
       "grammarInfo": "[T] [I]",
       "englishMeaning": "to collect things or information from different places; to come together in a group",
       "koreanMeaning": "모으다, 모이다, 수집하다"
+    },
+    {
+      "word": "GDP",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "Gross Domestic Product: the total monetary value of all finished goods and services produced within a country's borders in a specific time period",
+      "koreanMeaning": "국내총생산"
     },
     {
       "word": "gem",
@@ -5357,6 +6470,20 @@
       "koreanMeaning": "곡물 저장고, 곡창"
     },
     {
+      "word": "grant",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to agree to give someone what they ask for, such as permission or a right; to admit that something is true",
+      "koreanMeaning": "수여하다, 허락하다, 인정하다"
+    },
+    {
+      "word": "grant",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an amount of money given by a government or organization for a specific purpose, such as education or research",
+      "koreanMeaning": "보조금, 지원금, 장학금"
+    },
+    {
       "word": "grateful",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -5413,6 +6540,20 @@
       "koreanMeaning": "끔찍한, 섬뜩한, 무시무시한"
     },
     {
+      "word": "groan",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to make a deep, low sound showing pain, despair, or annoyance; to creak under heavy weight",
+      "koreanMeaning": "신음하다, 앓는 소리를 내다, 삐걱거리다"
+    },
+    {
+      "word": "groan",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a deep, low sound of pain, disapproval, or complaint",
+      "koreanMeaning": "신음, 신음 소리, 투덜거림"
+    },
+    {
       "word": "gruesome",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -5446,6 +6587,20 @@
       "grammarInfo": "",
       "englishMeaning": "feeling ashamed because you have done something wrong; having broken a law",
       "koreanMeaning": "죄책감이 드는, 유죄의"
+    },
+    {
+      "word": "gust",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a sudden, strong rush of wind, rain, smoke, or emotion",
+      "koreanMeaning": "돌풍, 갑작스러운 바람, (감정의) 분출"
+    },
+    {
+      "word": "gust",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to blow suddenly and strongly in short bursts",
+      "koreanMeaning": "돌풍이 불다, 거세게 몰아치다"
     },
     {
       "word": "habitation",
@@ -5616,6 +6771,55 @@
       "koreanMeaning": "정신과 의사"
     },
     {
+      "word": "heart failure",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a serious medical condition in which the heart becomes too weak or stiff to pump enough blood around the body",
+      "koreanMeaning": "심부전"
+    },
+    {
+      "word": "heartbeat",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the regular movement and sound of the heart pumping blood through the body",
+      "koreanMeaning": "심장 박동, 고동"
+    },
+    {
+      "word": "heed",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to pay careful attention to advice, a warning, or a rule and follow it",
+      "koreanMeaning": "주의를 기울이다, 유념하다, 따르다"
+    },
+    {
+      "word": "heed",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "careful attention or notice given to someone's words or warnings",
+      "koreanMeaning": "주의, 유의, 조심"
+    },
+    {
+      "word": "hemorrhage",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "heavy or uncontrollable bleeding from a damaged blood vessel inside or outside the body",
+      "koreanMeaning": "출혈, 대량 출혈"
+    },
+    {
+      "word": "hemorrhage",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to bleed heavily, or to lose large amounts of money or resources rapidly",
+      "koreanMeaning": "출혈하다, (자금·자원 등이) 대량으로 유출되다"
+    },
+    {
+      "word": "herein",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "in this document, book, law, or statement",
+      "koreanMeaning": "여기에, 이 문서(조항) 안에"
+    },
+    {
       "word": "hereinafter",
       "partOfSpeech": "adv.",
       "grammarInfo": "",
@@ -5628,6 +6832,13 @@
       "grammarInfo": "[C] [U]",
       "englishMeaning": "a belief or opinion that strongly disagrees with accepted religious or traditional beliefs",
       "koreanMeaning": "이단, 이단설"
+    },
+    {
+      "word": "heritage",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [usually singular]",
+      "englishMeaning": "the traditions, qualities, buildings, and cultural achievements passed down from previous generations",
+      "koreanMeaning": "유산, 전통, 세습 재산"
     },
     {
       "word": "hesitate",
@@ -5665,6 +6876,13 @@
       "koreanMeaning": "역사, 이력"
     },
     {
+      "word": "homeostasis",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the ability of a living organism or system to maintain stable internal conditions despite external changes",
+      "koreanMeaning": "항상성"
+    },
+    {
       "word": "homicide",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -5693,6 +6911,20 @@
       "koreanMeaning": "명예로운, 존경할 만한, 고결한"
     },
     {
+      "word": "horizontal",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "flat and level with the ground, parallel to the horizon rather than upright",
+      "koreanMeaning": "수평의, 가로의"
+    },
+    {
+      "word": "horizontal",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a flat, level line, plane, or position parallel to the horizon",
+      "koreanMeaning": "수평선, 수평면"
+    },
+    {
       "word": "hostile",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -5707,6 +6939,27 @@
       "koreanMeaning": "적대감, 적의"
     },
     {
+      "word": "House of Representatives",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[singular]",
+      "englishMeaning": "the lower chamber of the US Congress and several other national legislatures, whose members represent districts based on population",
+      "koreanMeaning": "하원(미국 연방 의회 등의)"
+    },
+    {
+      "word": "household",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "all the people living together in one house or apartment as a family or group",
+      "koreanMeaning": "가정, 가구, 세대"
+    },
+    {
+      "word": "household",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "relating to the home, family life, or daily management of a house; well-known to everyone",
+      "koreanMeaning": "가정의, 가사용의, 누구나 다 아는"
+    },
+    {
       "word": "housing market",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -5719,6 +6972,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a short-barreled artillery gun designed to fire shells at a high angle",
       "koreanMeaning": "곡사포"
+    },
+    {
+      "word": "howling",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "making a loud, long, crying sound like a wolf or strong wind; very great or extreme",
+      "koreanMeaning": "울부짖는, 휘몰아치는, 엄청난"
+    },
+    {
+      "word": "howling",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "a loud, prolonged wailing cry made by an animal such as a dog or wolf, or the sound of strong wind",
+      "koreanMeaning": "울부짖음, (바람의) 윙윙거리는 소리"
     },
     {
       "word": "hue",
@@ -5889,6 +7156,13 @@
       "koreanMeaning": "영향력이 강한, 강렬한"
     },
     {
+      "word": "impair",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to damage, weaken, or reduce the quality, strength, or effectiveness of something",
+      "koreanMeaning": "손상시키다, 악화시키다, 저해하다"
+    },
+    {
       "word": "imperfect",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -5896,11 +7170,25 @@
       "koreanMeaning": "불완전한, 결함이 있는"
     },
     {
+      "word": "impersonate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to pretend to be another person by copying their voice, appearance, or behavior, either for entertainment or to deceive",
+      "koreanMeaning": "~인 체하다, 사칭하다, 성대모사하다"
+    },
+    {
       "word": "implicate",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
       "englishMeaning": "to show that someone or something is closely connected to or involved in something such as a crime",
       "koreanMeaning": "(범죄 등에) 연루되었음을 보여주다, 시사하다"
+    },
+    {
+      "word": "implicit",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "suggested or understood without being stated directly; complete and without doubt",
+      "koreanMeaning": "암묵적인, 내포된, 절대적인"
     },
     {
       "word": "implore",
@@ -5952,6 +7240,13 @@
       "koreanMeaning": "투옥하다, 감금하다, 가두다"
     },
     {
+      "word": "impulse",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a sudden strong urge to act without thinking; a force acting over a brief time that changes an object's momentum",
+      "koreanMeaning": "충동, 자극, 충격량, 추진력"
+    },
+    {
       "word": "in general",
       "partOfSpeech": "idm.",
       "grammarInfo": "",
@@ -5978,6 +7273,27 @@
       "grammarInfo": "",
       "englishMeaning": "after a long period of time; eventually, considering the final outcome",
       "koreanMeaning": "장기적으로는, 결국에는"
+    },
+    {
+      "word": "inaccurate",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "not completely correct or exact; containing errors",
+      "koreanMeaning": "부정확한, 틀린"
+    },
+    {
+      "word": "inarguably",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "in a way that cannot be doubted or argued against; undeniably",
+      "koreanMeaning": "논쟁의 여지없이, 명백히, 틀림없이"
+    },
+    {
+      "word": "incantation",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "special words or a formula spoken or chanted to produce a magical effect; a spell or charm",
+      "koreanMeaning": "주문, 주술"
     },
     {
       "word": "incentivize",
@@ -6113,11 +7429,39 @@
       "koreanMeaning": "산업, 공업, 근면"
     },
     {
+      "word": "inefficient",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "not organized, skilled, or able to work well without wasting time, money, or energy",
+      "koreanMeaning": "비효율적인, 능률이 오르지 않는"
+    },
+    {
+      "word": "inequality",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "an unfair difference in wealth, opportunities, or status between people; a mathematical statement showing two values are not equal",
+      "koreanMeaning": "불평등, 불균형, 부등식"
+    },
+    {
+      "word": "inevitable",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "certain to happen and impossible to avoid or prevent",
+      "koreanMeaning": "피할 수 없는, 불가피한, 필연적인"
+    },
+    {
       "word": "inexcusable",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "too bad or wrong to be forgiven, justified, or accepted",
       "koreanMeaning": "용서할 수 없는, 용납할 수 없는, 변명의 여지가 없는"
+    },
+    {
+      "word": "infamous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "well known for being bad, evil, cruel, or shocking; notorious",
+      "koreanMeaning": "악명 높은, 오명을 쓴"
     },
     {
       "word": "infancy",
@@ -6232,6 +7576,13 @@
       "koreanMeaning": "알리다, 통지하다"
     },
     {
+      "word": "informal",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "relaxed, friendly, and casual, without strict rules, official procedures, or ceremony",
+      "koreanMeaning": "비공식적인, 격식을 차리지 않는, 일상적인"
+    },
+    {
       "word": "infrastructure",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
@@ -6244,6 +7595,13 @@
       "grammarInfo": "",
       "englishMeaning": "not happening often; rare",
       "koreanMeaning": "드문, 자주 일어나지 않는"
+    },
+    {
+      "word": "infringe",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to break a law or rule, or to limit and violate someone's legal rights or freedom",
+      "koreanMeaning": "침해하다, 위반하다, 어기다"
     },
     {
       "word": "ingredient",
@@ -6260,6 +7618,13 @@
       "koreanMeaning": "내재하는, 고유의, 타고난"
     },
     {
+      "word": "inheritance",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "money, property, or a title received from someone who has died; genetic traits passed from parents to offspring",
+      "koreanMeaning": "상속, 유산, 유전"
+    },
+    {
       "word": "initiate",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -6267,11 +7632,32 @@
       "koreanMeaning": "시작하다, 개시하다, 착수하다"
     },
     {
+      "word": "initiative",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a new plan or action intended to solve a problem; the ability to make decisions and act independently without being told",
+      "koreanMeaning": "계획, 진취성, 주도권, 솔선수범"
+    },
+    {
+      "word": "innovation",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a new idea, method, product, or invention, or the introduction of new ways of doing things",
+      "koreanMeaning": "혁신, 쇄신, 새로운 제도나 제품"
+    },
+    {
       "word": "innumerable",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "too many to be counted; countless",
       "koreanMeaning": "셀 수 없이 많은, 무수한"
+    },
+    {
+      "word": "inquiry",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a question asking for information; an official investigation into a matter",
+      "koreanMeaning": "질문, 문의, 조사, 탐구"
     },
     {
       "word": "inquisitive",
@@ -6302,6 +7688,20 @@
       "koreanMeaning": "만족할 줄 모르는, 탐욕스러운"
     },
     {
+      "word": "inscribe",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to write, carve, or engrave words or symbols onto a hard surface such as stone, metal, or a book",
+      "koreanMeaning": "새기다, 기입하다, 헌정하다"
+    },
+    {
+      "word": "inscription",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "words or symbols written, carved, or engraved on a monument, coin, gravestone, or inside a book",
+      "koreanMeaning": "비문, 명문, 새긴 글"
+    },
+    {
       "word": "inside and out",
       "partOfSpeech": "idm.",
       "grammarInfo": "",
@@ -6328,6 +7728,20 @@
       "grammarInfo": "[C] [U]",
       "englishMeaning": "a large piece of equipment, military base, or system set up for use in a particular place",
       "koreanMeaning": "설비, 장치, 시설, 설치"
+    },
+    {
+      "word": "instantaneous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "happening or done immediately, without any noticeable delay",
+      "koreanMeaning": "즉각적인, 순간적인"
+    },
+    {
+      "word": "institution",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a large important organization such as a university, bank, or hospital; an established law, custom, or social practice",
+      "koreanMeaning": "기관, 협회, 제도, 관습"
     },
     {
       "word": "instrument",
@@ -6400,11 +7814,25 @@
       "koreanMeaning": "의도, 계획"
     },
     {
+      "word": "intentionally",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "done on purpose rather than by accident; deliberately",
+      "koreanMeaning": "의도적으로, 고의로"
+    },
+    {
       "word": "interconnect",
       "partOfSpeech": "v.",
       "grammarInfo": "[T] [I]",
       "englishMeaning": "to connect or be connected with each other",
       "koreanMeaning": "상호 연결하다, 서로 이어지다"
+    },
+    {
+      "word": "interdependence",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the condition in which two or more people, groups, or countries depend on each other for support or survival",
+      "koreanMeaning": "상호 의존, 공존"
     },
     {
       "word": "interdiction",
@@ -6491,6 +7919,20 @@
       "koreanMeaning": "만취, 중독, 도취"
     },
     {
+      "word": "intrigue",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the activity of making secret plans to harm or deceive someone; a feeling of strong curiosity and interest",
+      "koreanMeaning": "음모, 계략, 강한 흥미"
+    },
+    {
+      "word": "intrigue",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to make someone very interested and curious because something is unusual or mysterious; to plot secretly",
+      "koreanMeaning": "강한 흥미를 불러일으키다, 호기심을 자극하다, 음모를 꾸미다"
+    },
+    {
       "word": "introduce",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -6517,6 +7959,13 @@
       "grammarInfo": "[U] [C]",
       "englishMeaning": "the ability to understand or know something immediately without needing conscious reasoning",
       "koreanMeaning": "직관, 직관력, 직감"
+    },
+    {
+      "word": "intuitive",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "based on feelings or immediate understanding rather than conscious reasoning or proof; easy to use without instruction",
+      "koreanMeaning": "직관적인, 직감에 의한"
     },
     {
       "word": "invasion",
@@ -6561,6 +8010,13 @@
       "koreanMeaning": "투자"
     },
     {
+      "word": "invoke",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to mention or use a law, rule, or authority as a reason or support for an action; to call upon a god or spirit for help",
+      "koreanMeaning": "(법·권위 등을) 적용하다, 원용하다, 불러일으키다, 기원하다"
+    },
+    {
       "word": "involve",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -6575,11 +8031,46 @@
       "koreanMeaning": "비이성적인, 불합리한"
     },
     {
+      "word": "irresponsible",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "not thinking carefully enough about the possible bad results of what you do; lacking a sense of duty",
+      "koreanMeaning": "무책임한, 분별없는"
+    },
+    {
+      "word": "IRS",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "Internal Revenue Service: the US government agency responsible for collecting federal taxes and enforcing tax laws",
+      "koreanMeaning": "미국 국세청"
+    },
+    {
       "word": "isolate",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
       "englishMeaning": "to separate one person, group, or thing from others",
       "koreanMeaning": "고립시키다, 격리하다, 분리하다"
+    },
+    {
+      "word": "isosceles triangle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a triangle that has two sides of equal length and two equal angles opposite those sides",
+      "koreanMeaning": "이등변삼각형"
+    },
+    {
+      "word": "iterate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to repeat a process, calculation, or statement, often in order to improve or refine a result",
+      "koreanMeaning": "반복하다, 되풀이하다"
+    },
+    {
+      "word": "jailor",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person in charge of a prison or the prisoners kept inside it; a prison guard",
+      "koreanMeaning": "간수, 교도관"
     },
     {
       "word": "jealousy",
@@ -6594,6 +8085,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to put something such as a plan, reputation, or life in danger of being harmed or destroyed",
       "koreanMeaning": "위태롭게 하다, 위험에 빠뜨리다"
+    },
+    {
+      "word": "jeopardy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "danger of loss, harm, failure, or legal punishment",
+      "koreanMeaning": "위험, 위기, (법적) 처벌의 위험"
     },
     {
       "word": "joinder",
@@ -6638,6 +8136,13 @@
       "koreanMeaning": "관할권, 사법권, 관할 구역"
     },
     {
+      "word": "jurisprudence",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the scientific and philosophical study of law and legal systems",
+      "koreanMeaning": "법학, 법리학, 판례 체계"
+    },
+    {
       "word": "justice",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -6671,6 +8176,20 @@
       "grammarInfo": "[U] [C]",
       "englishMeaning": "the crime of taking someone away illegally by force and holding them prisoner, often to demand money",
       "koreanMeaning": "납치, 유괴"
+    },
+    {
+      "word": "kidney",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "either of the two bean-shaped organs in the lower back that filter waste from the blood and produce urine",
+      "koreanMeaning": "신장, 콩팥"
+    },
+    {
+      "word": "kindergarten",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a school or class that prepares young children, usually around five years old, for elementary school",
+      "koreanMeaning": "유치원"
     },
     {
       "word": "kingdom",
@@ -6722,6 +8241,27 @@
       "koreanMeaning": "지뢰"
     },
     {
+      "word": "larceny",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the crime of stealing personal property belonging to someone else; theft",
+      "koreanMeaning": "절도, 절도죄"
+    },
+    {
+      "word": "large intestine",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the lower, wider part of the digestive tube where water is absorbed from remaining food waste before excretion",
+      "koreanMeaning": "대장, 큰창자"
+    },
+    {
+      "word": "larynx",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the hollow muscular organ at the top of the windpipe that contains the vocal cords; the voice box",
+      "koreanMeaning": "후두"
+    },
+    {
       "word": "latent",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -6736,11 +8276,46 @@
       "koreanMeaning": "칭송하다, 찬양하다"
     },
     {
+      "word": "laureate",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who has been given a very high honor or prize for outstanding achievement, especially a Nobel Prize",
+      "koreanMeaning": "수상자, 계관 시인"
+    },
+    {
+      "word": "laureate",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "honored with a prestigious award or distinction for creative or intellectual achievement",
+      "koreanMeaning": "월계관을 쓴, 영예로운 수상자의"
+    },
+    {
       "word": "law enforcement",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
       "englishMeaning": "the activity of making sure that the laws of a country are obeyed, or the police and agencies responsible for this",
       "koreanMeaning": "법의 집행, 치안 유지, 법 집행 기관"
+    },
+    {
+      "word": "lawn",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "an area of short, neatly cut grass around a house, in a garden, or in a park",
+      "koreanMeaning": "잔디, 잔디밭"
+    },
+    {
+      "word": "lawnmower",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a machine with rotating blades used for cutting grass on a lawn",
+      "koreanMeaning": "잔디깎이 기계"
+    },
+    {
+      "word": "lay into sb",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to attack someone physically with repeated blows, or to criticize and scold them very angrily",
+      "koreanMeaning": "~를 마구 때리다, 심하게 나무라다, 맹비난하다"
     },
     {
       "word": "lay low",
@@ -6820,11 +8395,25 @@
       "koreanMeaning": "군단, 다수, 무리"
     },
     {
+      "word": "legislative",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "having the power or function of making and passing laws",
+      "koreanMeaning": "입법의, 입법권을 가진"
+    },
+    {
       "word": "lend",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
       "englishMeaning": "to give something to someone for a short period of time, expecting it to be returned; to provide help or support",
       "koreanMeaning": "빌려주다, 대출하다, (도움·힘을) 보태다"
+    },
+    {
+      "word": "lengthy",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "continuing for a long time, or having many words or pages, often to a tedious degree",
+      "koreanMeaning": "긴, 장황한, 오랜 시간에 걸친"
     },
     {
       "word": "lest",
@@ -6848,6 +8437,20 @@
       "koreanMeaning": "활용하다, 이용하다"
     },
     {
+      "word": "levy",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to officially demand and collect money such as a tax, fee, or fine by legal authority",
+      "koreanMeaning": "(세금·벌금 등을) 부과하다, 징수하다"
+    },
+    {
+      "word": "levy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an amount of money, such as a tax or fee, that is officially collected by a government or organization",
+      "koreanMeaning": "부과금, 세금, 징수"
+    },
+    {
       "word": "liaison",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
@@ -6867,6 +8470,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "an officer of middle rank in the army, navy, or police force",
       "koreanMeaning": "중위, 소위, 부관"
+    },
+    {
+      "word": "life expectancy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the average number of years that a person or animal is expected to live based on statistical data",
+      "koreanMeaning": "기대 수명, 평균 수명"
     },
     {
       "word": "lifetime",
@@ -6909,6 +8519,20 @@
       "grammarInfo": "[U]",
       "englishMeaning": "written artistic works, especially those with high and lasting artistic value, such as novels, plays, and poetry",
       "koreanMeaning": "문학, 문학 작품, 문헌"
+    },
+    {
+      "word": "livelihood",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a way of earning money in order to pay for basic needs such as food, clothing, and housing",
+      "koreanMeaning": "생계, 생계 수단"
+    },
+    {
+      "word": "liver",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a large reddish-brown organ in the abdomen that cleans the blood, stores nutrients, and produces bile",
+      "koreanMeaning": "간"
     },
     {
       "word": "livery",
@@ -6960,6 +8584,13 @@
       "koreanMeaning": "숙박하다, 박히다, (불만·항의를) 제기하다"
     },
     {
+      "word": "loner",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who prefers to be alone and avoids spending time with other people",
+      "koreanMeaning": "외톨이, 혼자 있기를 좋아하는 사람"
+    },
+    {
       "word": "long-term",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -7009,6 +8640,13 @@
       "koreanMeaning": "베틀, 직기"
     },
     {
+      "word": "loophole",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a mistake or gap in a law, rule, or contract that allows people to avoid obeying it",
+      "koreanMeaning": "허점, 빠져나갈 구멍"
+    },
+    {
       "word": "loose cannon",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -7023,6 +8661,13 @@
       "koreanMeaning": "한쪽으로 치우친, 한쪽으로 처진"
     },
     {
+      "word": "lowly",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "low in social status, rank, or importance; humble and modest",
+      "koreanMeaning": "하찮은, 비천한, 지위가 낮은"
+    },
+    {
       "word": "loyalty",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -7035,6 +8680,13 @@
       "grammarInfo": "[U]",
       "englishMeaning": "good or bad things that happen to you by chance, not because of your own efforts",
       "koreanMeaning": "운, 행운"
+    },
+    {
+      "word": "lucrative",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "producing a large amount of money or profit; very profitable",
+      "koreanMeaning": "수익성이 좋은, 돈이 잘 벌리는"
     },
     {
       "word": "lure",
@@ -7072,6 +8724,20 @@
       "koreanMeaning": "기관총"
     },
     {
+      "word": "macroeconomics",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the branch of economics that studies large-scale economic factors such as national income, inflation, and unemployment",
+      "koreanMeaning": "거시경제학"
+    },
+    {
+      "word": "maelstrom",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a situation full of violent confusion, disorder, and rapid change; a powerful whirlpool in the sea",
+      "koreanMeaning": "대혼란, 소용돌이, 격변"
+    },
+    {
       "word": "magnitude",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
@@ -7093,11 +8759,39 @@
       "koreanMeaning": "유지하다, 관리하다, 주장하다"
     },
     {
+      "word": "make sense",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to have a clear meaning that is easy to understand; to be logical, reasonable, or practical",
+      "koreanMeaning": "이치에 맞다, 말이 되다, 이해가 되다"
+    },
+    {
       "word": "make someone's head swim/spin",
       "partOfSpeech": "idm.",
       "grammarInfo": "",
       "englishMeaning": "to make someone feel confused or dizzy",
       "koreanMeaning": "~을 혼란스럽게 하다, 현기증이 나게 하다"
+    },
+    {
+      "word": "make-believe",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "pretending or imagining that things are real when they are not, especially as a children's game",
+      "koreanMeaning": "상상 놀이, 가장, 꾸밈"
+    },
+    {
+      "word": "make-believe",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "imagined or pretended rather than real",
+      "koreanMeaning": "가상의, 꾸며낸, 상상 속의"
+    },
+    {
+      "word": "malignant",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "likely to grow uncontrollably, spread to other parts of the body, and cause death, especially of a tumor; showing great malice",
+      "koreanMeaning": "악성의, 치명적인, 악의에 찬"
     },
     {
       "word": "mammal",
@@ -7149,6 +8843,13 @@
       "koreanMeaning": "분명한, 명백한"
     },
     {
+      "word": "manor",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a large country house surrounded by land, especially one belonging to a noble family in medieval Europe",
+      "koreanMeaning": "장원, 영주의 대저택"
+    },
+    {
       "word": "manufacture",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -7189,6 +8890,27 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a person who suffers greatly or is killed because of their religious or political beliefs",
       "koreanMeaning": "순교자, 희생자"
+    },
+    {
+      "word": "mass",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a large amount or lump of something without a clear shape; the quantity of matter in a physical object",
+      "koreanMeaning": "덩어리, 다량, 대중, 질량"
+    },
+    {
+      "word": "mass",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "involving or affecting a very large number of people or things",
+      "koreanMeaning": "대량의, 대규모의, 대중의"
+    },
+    {
+      "word": "mass-produce",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to manufacture goods in very large quantities, typically using standardized designs and assembly lines",
+      "koreanMeaning": "대량 생산하다"
     },
     {
       "word": "massacre",
@@ -7233,11 +8955,25 @@
       "koreanMeaning": "성숙, 만기"
     },
     {
+      "word": "mayhem",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "violent disorder, chaos, and destruction; in law, the crime of intentionally injuring or crippling a person",
+      "koreanMeaning": "상해죄, 대혼란, 아수라장"
+    },
+    {
       "word": "MBA",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
       "englishMeaning": "Master of Business Administration; a postgraduate degree in business management",
       "koreanMeaning": "경영학 석사"
+    },
+    {
+      "word": "meanwhile",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "during the same period of time while something else is happening; on the other hand",
+      "koreanMeaning": "그동안에, 한편"
     },
     {
       "word": "meddle",
@@ -7268,6 +9004,27 @@
       "koreanMeaning": "기억력 감퇴, 망각"
     },
     {
+      "word": "mercenary",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a professional soldier hired to fight for a foreign country or group solely for money",
+      "koreanMeaning": "용병"
+    },
+    {
+      "word": "mercenary",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "interested only in making money or gaining material profit, without caring about ethics",
+      "koreanMeaning": "돈만 밝히는, 타산적인, 용병의"
+    },
+    {
+      "word": "mercury",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a heavy, silver-white metallic chemical element that is liquid at room temperature and used in some thermometers; the planet closest to the Sun",
+      "koreanMeaning": "수은, 수성(Mercury)"
+    },
+    {
       "word": "mercy",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -7287,6 +9044,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "an occasion when two or more companies or organizations join together to make one larger company",
       "koreanMeaning": "합병"
+    },
+    {
+      "word": "metabolism",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "all the chemical processes in a living organism that convert food into energy and build or repair cells",
+      "koreanMeaning": "신진대사, 물질대사"
     },
     {
       "word": "metabolite",
@@ -7315,6 +9079,20 @@
       "grammarInfo": "[C] [U]",
       "englishMeaning": "an unpleasant, unhealthy smell or vapor; a thick atmosphere of gloom or evil",
       "koreanMeaning": "(지저분하고 불쾌한) 기운, 냄새, 독기"
+    },
+    {
+      "word": "microeconomics",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the branch of economics that studies the behavior of individual consumers, households, and firms in making decisions",
+      "koreanMeaning": "미시경제학"
+    },
+    {
+      "word": "microscope",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an optical instrument using lenses to magnify tiny objects such as cells so they can be seen clearly",
+      "koreanMeaning": "현미경"
     },
     {
       "word": "mid-term",
@@ -7366,6 +9144,13 @@
       "koreanMeaning": "경범죄, 비행"
     },
     {
+      "word": "misfortune",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "bad luck, or an unfortunate and unpleasant event",
+      "koreanMeaning": "불운, 불행, 재난"
+    },
+    {
       "word": "misinformation",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -7378,6 +9163,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a name that is wrong or not proper or appropriate",
       "koreanMeaning": "부적절한 명칭, 부적절한 단어"
+    },
+    {
+      "word": "mitigate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to make something harmful, painful, or severe less intense or serious",
+      "koreanMeaning": "완화하다, 경감시키다, 누그러뜨리다"
     },
     {
       "word": "mnemonic",
@@ -7408,6 +9200,13 @@
       "koreanMeaning": "동원하다, 결집하다"
     },
     {
+      "word": "mockery",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "cruel laughter, teasing, or ridicule; an absurd or worthless imitation of something serious",
+      "koreanMeaning": "조롱, 비웃음, 엉터리, 웃음거리"
+    },
+    {
       "word": "moderation",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -7436,6 +9235,13 @@
       "koreanMeaning": "통화의, 화폐의, 금전적인"
     },
     {
+      "word": "monopoly",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "complete control of the supply of a product or service in a market by a single company or group",
+      "koreanMeaning": "독점, 전매, 독점 기업"
+    },
+    {
       "word": "monstrosity",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -7462,6 +9268,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a practical lesson about right and wrong behavior that you learn from a story or experience",
       "koreanMeaning": "교훈"
+    },
+    {
+      "word": "moral hazard",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the lack of incentive to guard against risk when a person or institution is protected from its consequences, such as by insurance or bailouts",
+      "koreanMeaning": "도덕적 해이"
     },
     {
       "word": "morality",
@@ -7511,6 +9324,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "an institution or person that works with a borrower to complete a mortgage transaction",
       "koreanMeaning": "주택융자알선업자"
+    },
+    {
+      "word": "mug",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to attack and rob someone in a public place such as a street",
+      "koreanMeaning": "(길거리에서) 강도짓을 하다, 노상 강도질을 하다"
+    },
+    {
+      "word": "mug",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a large, heavy cup with a handle used for hot drinks such as coffee or tea",
+      "koreanMeaning": "머그잔, 큰 잔"
     },
     {
       "word": "multiple",
@@ -7632,11 +9459,25 @@
       "koreanMeaning": "상호 간의, 서로의, 공동의"
     },
     {
+      "word": "myocardial infarction",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "the medical term for a heart attack, occurring when blood flow to part of the heart muscle is blocked",
+      "koreanMeaning": "심근 경색"
+    },
+    {
       "word": "naive",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "lacking experience, wisdom, or judgment, and too willing to believe that people are honest",
       "koreanMeaning": "순진한, 세상 물정 모르는, 천진난만한"
+    },
+    {
+      "word": "NASA",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "National Aeronautics and Space Administration: the US government agency responsible for space exploration and aviation research",
+      "koreanMeaning": "미국 항공우주국"
     },
     {
       "word": "necessary",
@@ -7681,6 +9522,13 @@
       "koreanMeaning": "과실, 태만, 부주의"
     },
     {
+      "word": "negligible",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "so small, slight, or unimportant that it is not worth considering",
+      "koreanMeaning": "무시해도 될 정도의, 하찮은, 아주 적은"
+    },
+    {
       "word": "negotiation",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -7693,6 +9541,13 @@
       "grammarInfo": "",
       "englishMeaning": "worried, anxious, or slightly frightened about something",
       "koreanMeaning": "긴장한, 불안해하는"
+    },
+    {
+      "word": "nexus",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a central connection, link, or meeting point that joins two or more things or people together",
+      "koreanMeaning": "연결, 유대, 중심지, 핵심"
     },
     {
       "word": "nightmare",
@@ -7714,6 +9569,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a point at which lines, pathways, or networks intersect or branch; a swelling on a plant stem",
       "koreanMeaning": "결절점, 교점, (네트워크의) 노드, 마디"
+    },
+    {
+      "word": "nonconformist",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who thinks and behaves in an independent way that does not follow accepted social rules or traditions",
+      "koreanMeaning": "비순응주의자, 관습에 얽매이지 않는 사람"
+    },
+    {
+      "word": "nonconformist",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "not following traditional ideas, customs, or established rules",
+      "koreanMeaning": "관습에 얽매이지 않는, 비순응적인"
     },
     {
       "word": "not add up",
@@ -7758,6 +9627,13 @@
       "koreanMeaning": "무효화하다, 효력을 없애다"
     },
     {
+      "word": "numerator",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the number above the line in a fraction that shows how many parts of the whole are taken",
+      "koreanMeaning": "분자(수학)"
+    },
+    {
       "word": "numerous",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -7798,6 +9674,27 @@
       "grammarInfo": "",
       "englishMeaning": "based on real facts and not influenced by personal beliefs or feelings",
       "koreanMeaning": "객관적인"
+    },
+    {
+      "word": "obnoxious",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "extremely unpleasant, offensive, and annoying",
+      "koreanMeaning": "아주 불쾌한, 몹시 얄미운, 지독한"
+    },
+    {
+      "word": "obscure",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "not well known and somewhat mysterious; difficult to understand or see clearly",
+      "koreanMeaning": "무명의, 잘 알려지지 않은, 모호한, 희미한"
+    },
+    {
+      "word": "obscure",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to hide something from view or make it difficult to see, hear, or understand",
+      "koreanMeaning": "가리다, 흐리게 하다, 모호하게 만들다"
     },
     {
       "word": "observe",
@@ -7842,6 +9739,13 @@
       "koreanMeaning": "흑요석의, 칠흑같이 검은"
     },
     {
+      "word": "obsolete",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "no longer used or useful because something newer and better has replaced it",
+      "koreanMeaning": "구식의, 쓸모없게 된, 시대에 뒤떨어진"
+    },
+    {
       "word": "obstacle",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -7849,11 +9753,25 @@
       "koreanMeaning": "장애물, 방해물"
     },
     {
+      "word": "obtuse",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "describing an angle between 90 and 180 degrees; slow to understand or insensitive",
+      "koreanMeaning": "둔각의, 둔한, 무딘"
+    },
+    {
       "word": "obvious",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "easy to see, recognize, or understand; clear",
       "koreanMeaning": "분명한, 명백한"
+    },
+    {
+      "word": "occasional",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "happening or done sometimes, but not regularly or frequently",
+      "koreanMeaning": "가끔의, 때때로의, 임시적인"
     },
     {
       "word": "occasionally",
@@ -7875,6 +9793,13 @@
       "grammarInfo": "",
       "englishMeaning": "extremely unpleasant, repulsive, and deserving hatred",
       "koreanMeaning": "몹시 싫은, 혐오스러운, 가증스러운"
+    },
+    {
+      "word": "OECD",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "Organization for Economic Cooperation and Development: an international organization of countries working together to promote economic growth and world trade",
+      "koreanMeaning": "경제협력개발기구"
     },
     {
       "word": "offer",
@@ -7912,11 +9837,25 @@
       "koreanMeaning": "공무원, 관리, 임원"
     },
     {
+      "word": "ominous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "giving the worrying impression that something bad or unpleasant is going to happen",
+      "koreanMeaning": "불길한, 험악한, 조짐이 나쁜"
+    },
+    {
       "word": "omission",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
       "englishMeaning": "the act of leaving something out or failing to do something that should be done",
       "koreanMeaning": "부작위, 누락, 생략"
+    },
+    {
+      "word": "omnipotent",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "having complete, unlimited power and able to do anything",
+      "koreanMeaning": "전능한, 무소불위의"
     },
     {
       "word": "on one's behalf",
@@ -7931,6 +9870,13 @@
       "grammarInfo": "[law]",
       "englishMeaning": "on the basis of a promise to do what the court instructs",
       "koreanMeaning": "법정지시이행서약을 하여"
+    },
+    {
+      "word": "on purpose",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "intentionally and deliberately, not by mistake or accident",
+      "koreanMeaning": "고의로, 일부러"
     },
     {
       "word": "on the level",
@@ -7959,6 +9905,20 @@
       "grammarInfo": "[informal] [AmE]",
       "englishMeaning": "honest and legal",
       "koreanMeaning": "정직한, 합법적인"
+    },
+    {
+      "word": "on the verge of",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "very close to experiencing or doing something, especially an important or dramatic event",
+      "koreanMeaning": "막 ~하려는 참에, ~의 직전에"
+    },
+    {
+      "word": "one way or another",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "by some means or method, even if it is not yet clear exactly how",
+      "koreanMeaning": "어떻게든, 어떤 방식으로든, 좌우간"
     },
     {
       "word": "one-horse town",
@@ -8038,6 +9998,13 @@
       "koreanMeaning": "억압적인, 압제적인, 무더운"
     },
     {
+      "word": "optimistic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "hopeful and confident about the future and expecting good things to happen",
+      "koreanMeaning": "낙관적인, 낙천적인"
+    },
+    {
       "word": "orbit",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -8050,6 +10017,13 @@
       "grammarInfo": "[T] [I]",
       "englishMeaning": "to travel in a curved path around a much larger object such as the Earth or the Sun",
       "koreanMeaning": "궤도를 돌다"
+    },
+    {
+      "word": "ordain",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to officially establish or decree by law or authority; to officially make someone a priest or minister",
+      "koreanMeaning": "제정하다, 명하다, 성직에 임명하다"
     },
     {
       "word": "ordeal",
@@ -8071,6 +10045,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a specialized structure within a living cell, such as a mitochondrion, that performs a specific function",
       "koreanMeaning": "세포 소기관"
+    },
+    {
+      "word": "organic chemistry",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the branch of chemistry that studies carbon-containing compounds and their reactions",
+      "koreanMeaning": "유기 화학"
     },
     {
       "word": "organism",
@@ -8262,6 +10243,13 @@
       "koreanMeaning": "개요, 개관"
     },
     {
+      "word": "overwhelming",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "very great in amount, force, or emotional effect, so that it is difficult to resist or deal with",
+      "koreanMeaning": "압도적인, 감당하기 힘든, 벅찬"
+    },
+    {
       "word": "ovum",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [technical]",
@@ -8283,6 +10271,13 @@
       "koreanMeaning": "산소"
     },
     {
+      "word": "oxymoron",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a figure of speech in which two words with opposite meanings are combined together, such as 'bitter sweet'",
+      "koreanMeaning": "모순 어법"
+    },
+    {
       "word": "pacify",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -8302,6 +10297,27 @@
       "grammarInfo": "",
       "englishMeaning": "very small in amount or value and not worth considering",
       "koreanMeaning": "보잘것없는, 하찮은, 쥐꼬리만한"
+    },
+    {
+      "word": "pancreas",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a large gland behind the stomach that produces digestive enzymes and hormones such as insulin",
+      "koreanMeaning": "췌장, 이자"
+    },
+    {
+      "word": "pandemic",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an outbreak of an infectious disease that spreads across multiple countries or continents and affects a huge proportion of the world's population",
+      "koreanMeaning": "팬데믹, 세계적 대유행병"
+    },
+    {
+      "word": "pandemic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "prevalent over a whole country or the entire world",
+      "koreanMeaning": "세계적으로 유행하는, 만연한"
     },
     {
       "word": "panic",
@@ -8346,11 +10362,32 @@
       "koreanMeaning": "평행선, 유사점"
     },
     {
+      "word": "parallelogram",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a four-sided flat shape whose opposite sides are parallel and equal in length",
+      "koreanMeaning": "평행사변형"
+    },
+    {
+      "word": "paralysis",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the loss of the ability to move or feel part or all of the body; a state in which activity or progress stops completely",
+      "koreanMeaning": "마비, 불수"
+    },
+    {
       "word": "paranoid",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "unreasonably anxious and afraid that other people are trying to harm or trick you",
       "koreanMeaning": "편집증적인, 피해망상적인, 지나치게 의심하는"
+    },
+    {
+      "word": "parasite",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an organism that lives on or inside another living thing and gets food from it while harming it; a person who lives off others without working",
+      "koreanMeaning": "기생충, 기생 생물, 남에게 얹혀사는 사람"
     },
     {
       "word": "parley",
@@ -8365,6 +10402,27 @@
       "grammarInfo": "[I]",
       "englishMeaning": "to hold a discussion with an enemy or opponent in order to settle a dispute",
       "koreanMeaning": "교섭하다, 협상하다"
+    },
+    {
+      "word": "parliament",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the group of elected politicians who make the laws for a country, especially in the UK and Commonwealth nations",
+      "koreanMeaning": "의회, 국회"
+    },
+    {
+      "word": "parrot",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a brightly colored tropical bird with a curved beak that can copy human speech",
+      "koreanMeaning": "앵무새"
+    },
+    {
+      "word": "parrot",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to repeat what someone else has said or written without understanding or thinking about it",
+      "koreanMeaning": "앵무새처럼 따라 말하다, 흉내 내다"
     },
     {
       "word": "participant",
@@ -8486,6 +10544,13 @@
       "koreanMeaning": "미결의, 임박한, 계류 중인"
     },
     {
+      "word": "pendulum",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a weight hung from a fixed point so that it can swing freely backward and forward, used to regulate clocks",
+      "koreanMeaning": "진자, 시계추"
+    },
+    {
       "word": "penetrate",
       "partOfSpeech": "v.",
       "grammarInfo": "[T] [I]",
@@ -8498,6 +10563,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a piece of land that is almost completely surrounded by water but is joined to a larger landmass",
       "koreanMeaning": "반도"
+    },
+    {
+      "word": "penitentiary",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a large prison for people convicted of serious crimes",
+      "koreanMeaning": "교도소, 형무소"
     },
     {
       "word": "perceive",
@@ -8577,6 +10649,13 @@
       "koreanMeaning": "인내, 끈기, 불굴의 노력"
     },
     {
+      "word": "persistent",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "continuing firmly to do something despite difficulty or opposition; lasting for a long time without stopping",
+      "koreanMeaning": "끈질긴, 집요한, 지속적인, 끊임없는"
+    },
+    {
       "word": "personable",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -8612,11 +10691,32 @@
       "koreanMeaning": "관계하다, 관련되다, 속하다"
     },
     {
+      "word": "pessimistic",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "expecting that bad things will happen in the future or that a situation will have a bad result",
+      "koreanMeaning": "비관적인, 염세적인"
+    },
+    {
       "word": "pestle",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
       "englishMeaning": "a heavy club-shaped tool used for crushing or grinding substances in a bowl called a mortar",
       "koreanMeaning": "절굿공이, 막자"
+    },
+    {
+      "word": "petition",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a written document signed by many people asking a government or authority to change something; a formal request to a court",
+      "koreanMeaning": "청원, 청원서, 탄원"
+    },
+    {
+      "word": "petition",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to make a formal request to a person in authority, a government, or a court of law",
+      "koreanMeaning": "청원하다, 탄원하다, 간청하다"
     },
     {
       "word": "petrify",
@@ -8631,6 +10731,13 @@
       "grammarInfo": "[T] [technical]",
       "englishMeaning": "to slowly change something, such as wood into stone or a substance like stone over a very long period of time",
       "koreanMeaning": "석화시키다, 경화시키다"
+    },
+    {
+      "word": "petty",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "small, trivial, and not important; caring too much about minor details and acting unkindly",
+      "koreanMeaning": "사소한, 하찮은, 속 좁은, 옹졸한"
     },
     {
       "word": "Ph.D.",
@@ -8710,6 +10817,20 @@
       "koreanMeaning": "인지질"
     },
     {
+      "word": "phosphorus",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a nonmetallic chemical element essential to living cells and DNA, that glows faintly in the dark and burns easily",
+      "koreanMeaning": "인(원소)"
+    },
+    {
+      "word": "physiology",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the scientific study of how living organisms and their body parts function",
+      "koreanMeaning": "생리학, 생리 기능"
+    },
+    {
       "word": "pillage",
       "partOfSpeech": "v.",
       "grammarInfo": "[T] [I]",
@@ -8759,6 +10880,13 @@
       "koreanMeaning": "괴롭히다, 시달리게 하다"
     },
     {
+      "word": "plaintiff",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person or organization that brings a legal case against someone in a civil court of law",
+      "koreanMeaning": "원고(민사 소송의)"
+    },
+    {
       "word": "planet",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -8778,6 +10906,27 @@
       "grammarInfo": "[C]",
       "englishMeaning": "one of the official beliefs and goals of an organization (such as a political party)",
       "koreanMeaning": "정당 등의 조직 강령"
+    },
+    {
+      "word": "plasma",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the clear, yellowish liquid part of blood in which blood cells are suspended",
+      "koreanMeaning": "혈장, 플라스마"
+    },
+    {
+      "word": "platelet",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a tiny cell fragment in the blood that helps blood clot to stop bleeding",
+      "koreanMeaning": "혈소판"
+    },
+    {
+      "word": "plead",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to ask someone for something in a very urgent, emotional way; to formally state in court whether you are guilty or innocent",
+      "koreanMeaning": "간청하다, 애원하다, 탄원하다, (법정에서) 답변하다"
     },
     {
       "word": "pledge",
@@ -8892,6 +11041,20 @@
       "koreanMeaning": "여론 조사원"
     },
     {
+      "word": "pollutant",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a harmful chemical or waste substance that contaminates air, water, or soil",
+      "koreanMeaning": "오염 물질"
+    },
+    {
+      "word": "pollution",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the process of making air, water, or soil dirty and unsafe with harmful substances or waste",
+      "koreanMeaning": "오염, 공해"
+    },
+    {
       "word": "population",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -8934,6 +11097,27 @@
       "koreanMeaning": "가능한, 있을 수 있는"
     },
     {
+      "word": "posterity",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "all future generations of people who will live after the present time",
+      "koreanMeaning": "후세, 후대, 자손"
+    },
+    {
+      "word": "postulate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to suggest or assume a basic idea or principle as true in order to form the basis of a theory or argument",
+      "koreanMeaning": "가정하다, 상정하다, 자명한 이치로 주장하다"
+    },
+    {
+      "word": "postulate",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a fundamental principle or assumption accepted as true without proof as the starting point for reasoning",
+      "koreanMeaning": "공준, 기본 가정, 전제 조건"
+    },
+    {
       "word": "potent",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -8955,6 +11139,20 @@
       "koreanMeaning": "불안정한, 위태로운"
     },
     {
+      "word": "precedent",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "an earlier action, event, or legal decision that serves as an example or guide for similar situations in the future",
+      "koreanMeaning": "선례, 전례, 판례"
+    },
+    {
+      "word": "precedent",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "coming before something else in time, order, or importance",
+      "koreanMeaning": "선행하는, 앞서는"
+    },
+    {
       "word": "precipitous",
       "partOfSpeech": "adj.",
       "grammarInfo": "[formal]",
@@ -8974,6 +11172,13 @@
       "grammarInfo": "[formal]",
       "englishMeaning": "done too quickly and without enough thought or planning",
       "koreanMeaning": "경솔한, 무모한"
+    },
+    {
+      "word": "preclude",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to prevent something from happening or make it impossible",
+      "koreanMeaning": "배제하다, 불가능하게 하다, 방해하다"
     },
     {
       "word": "precursor",
@@ -9032,6 +11237,13 @@
       "koreanMeaning": "준비하다, 대비하다"
     },
     {
+      "word": "prescribe",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to state officially what rule, penalty, or action must be followed; to recommend a medicine or treatment for a patient",
+      "koreanMeaning": "규정하다, 정하다, 처방하다"
+    },
+    {
       "word": "presume",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -9044,6 +11256,20 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to suppose that something is true based on probability, even without definite proof",
       "koreanMeaning": "추정하다, 간주하다, 감히 ~하다"
+    },
+    {
+      "word": "prick",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to make a tiny hole in something with a sharp point, or to cause a sharp, stinging pain",
+      "koreanMeaning": "찌르다, 따끔거리다, (귀를) 쫑긋 세우다"
+    },
+    {
+      "word": "prick",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a small mark or hole made by something sharp, or a sudden sharp, stinging sensation",
+      "koreanMeaning": "찌름, 바늘구멍, 따끔한 통증"
     },
     {
       "word": "primary",
@@ -9172,11 +11398,39 @@
       "koreanMeaning": "금지, 금지령"
     },
     {
+      "word": "projectile",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an object thrown through the air or fired from a weapon, such as a bullet, arrow, or rocket",
+      "koreanMeaning": "발사체, 투사체, 포탄"
+    },
+    {
+      "word": "projectile",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "designed to be thrown or shot forward with force, or moving through the air after being launched",
+      "koreanMeaning": "발사하는, 투사의"
+    },
+    {
       "word": "proliferate",
       "partOfSpeech": "v.",
       "grammarInfo": "[I] [T]",
       "englishMeaning": "to increase rapidly in number or amount; to multiply quickly",
       "koreanMeaning": "급증하다, 확산되다, 증식하다"
+    },
+    {
+      "word": "prominent",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "important, well-known, and respected; easily seen or sticking out noticeably",
+      "koreanMeaning": "저명한, 중요한, 두드러진, 돌출된"
+    },
+    {
+      "word": "promote",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to help something develop, grow, or succeed; to advertise a product; to move someone to a higher rank or job",
+      "koreanMeaning": "촉진하다, 홍보하다, 승진시키다"
     },
     {
       "word": "proof",
@@ -9221,6 +11475,13 @@
       "koreanMeaning": "예언자, 선지자"
     },
     {
+      "word": "proportion",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a part or share of a whole; the correct or balanced relationship in size, amount, or degree between things",
+      "koreanMeaning": "비율, 부분, 균형, 비례"
+    },
+    {
       "word": "prosecutor",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -9254,6 +11515,13 @@
       "grammarInfo": "[C] [U]",
       "englishMeaning": "an essential natural substance made of amino acids that builds and repairs body tissues in living things",
       "koreanMeaning": "단백질"
+    },
+    {
+      "word": "proton",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a positively charged particle found in the nucleus of every atom",
+      "koreanMeaning": "양성자"
     },
     {
       "word": "protrude",
@@ -9319,11 +11587,39 @@
       "koreanMeaning": "배후조종하다"
     },
     {
+      "word": "pull up",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to bring a vehicle to a stop; to move a chair closer to something",
+      "koreanMeaning": "(차가) 멈추다, 서다, (의자를) 끌어당기다"
+    },
+    {
+      "word": "pulley",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a simple machine consisting of a wheel with a grooved rim over which a rope or chain passes to lift heavy loads",
+      "koreanMeaning": "도르래"
+    },
+    {
       "word": "punctual",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "arriving, happening, or doing something at the exact agreed or expected time",
       "koreanMeaning": "시간을 엄수하는, 제시간에 하는"
+    },
+    {
+      "word": "purge",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to remove unwanted people, impurities, or bad feelings from an organization, body, or mind",
+      "koreanMeaning": "숙청하다, 제거하다, 정화하다"
+    },
+    {
+      "word": "purge",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the sudden, often violent removal of people who are considered undesirable or disloyal from an organization or country",
+      "koreanMeaning": "숙청, 제거, 정화"
     },
     {
       "word": "purification",
@@ -9387,6 +11683,20 @@
       "grammarInfo": "[C] [informal]",
       "englishMeaning": "an unskillful doctor or a person who falsely claims to have medical skills",
       "koreanMeaning": "돌팔이 의사"
+    },
+    {
+      "word": "quadrilateral",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a flat geometric shape with four straight sides and four angles, such as a square or rectangle",
+      "koreanMeaning": "사변형, 사각형"
+    },
+    {
+      "word": "quadrilateral",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "having four straight sides",
+      "koreanMeaning": "사변형의, 네 변을 가진"
     },
     {
       "word": "quaint",
@@ -9578,6 +11888,20 @@
       "koreanMeaning": "무작위의, 임의의, 닥치는 대로의"
     },
     {
+      "word": "ratify",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to make a treaty, agreement, or law officially valid by signing or voting for it",
+      "koreanMeaning": "비준하다, 승인하다, 인가하다"
+    },
+    {
+      "word": "rational",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "based on clear thought, reason, and logic rather than emotions or feelings",
+      "koreanMeaning": "합리적인, 이성적인"
+    },
+    {
       "word": "ravenous",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -9723,6 +12047,13 @@
       "grammarInfo": "[T] [I]",
       "englishMeaning": "to make a military observation or preliminary survey of a region or enemy position",
       "koreanMeaning": "정찰하다, 답사하다"
+    },
+    {
+      "word": "rectangle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a flat shape with four straight sides, four right angles, and opposite sides of equal length",
+      "koreanMeaning": "직사각형"
     },
     {
       "word": "rectify",
@@ -9900,6 +12231,13 @@
       "koreanMeaning": "끈질긴, 수그러들지 않는"
     },
     {
+      "word": "reliant",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "needing or depending on someone or something in order to survive, function, or succeed",
+      "koreanMeaning": "의존하는, 의지하는"
+    },
+    {
       "word": "reluctant",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -9949,6 +12287,13 @@
       "koreanMeaning": "잔존물, 나머지, 유물"
     },
     {
+      "word": "remorse",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a deep feeling of guilt, regret, and sadness for having done something wrong or hurt someone",
+      "koreanMeaning": "양심의 가책, 깊은 후회, 회한"
+    },
+    {
       "word": "renegade",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -9961,6 +12306,27 @@
       "grammarInfo": "[only before noun]",
       "englishMeaning": "having deserted a cause, organization, or set of principles",
       "koreanMeaning": "배신한, 변절한, 반역하는"
+    },
+    {
+      "word": "renowned",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "famous and admired by many people for a special skill, achievement, or quality",
+      "koreanMeaning": "유명한, 저명한, 명성 높은"
+    },
+    {
+      "word": "repeal",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to officially cancel or revoke a law, regulation, or act so that it is no longer valid",
+      "koreanMeaning": "폐지하다, 철회하다, 무효로 하다"
+    },
+    {
+      "word": "repeal",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the act of officially ending or canceling a law or rule",
+      "koreanMeaning": "폐지, 철회"
     },
     {
       "word": "repel",
@@ -10124,6 +12490,13 @@
       "koreanMeaning": "각각, 각자, 제각기"
     },
     {
+      "word": "respiration",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the process of breathing air in and out, or the cellular process of releasing energy from food using oxygen",
+      "koreanMeaning": "호흡, 호흡 작용"
+    },
+    {
       "word": "respond",
       "partOfSpeech": "v.",
       "grammarInfo": "[I]",
@@ -10157,6 +12530,13 @@
       "grammarInfo": "[I]",
       "englishMeaning": "to hurt or attack someone because they have harmed or attacked you first",
       "koreanMeaning": "보복하다, 앙갚음하다, 반격하다"
+    },
+    {
+      "word": "retire",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to stop working permanently because you have reached a certain age or chosen to leave your career",
+      "koreanMeaning": "은퇴하다, 퇴직하다, 물러나다"
     },
     {
       "word": "retraction",
@@ -10250,6 +12630,13 @@
       "koreanMeaning": "수사학, 미사여구, 웅변"
     },
     {
+      "word": "rhombus",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a flat shape with four straight sides of equal length and opposite angles that are equal",
+      "koreanMeaning": "마름모"
+    },
+    {
       "word": "rice",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -10304,6 +12691,13 @@
       "grammarInfo": "",
       "englishMeaning": "morally right, good, and justifiable",
       "koreanMeaning": "의로운, 정당한, 올바른"
+    },
+    {
+      "word": "rigid",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "stiff and not able to bend or change shape easily; strict and unwilling to change rules or opinions",
+      "koreanMeaning": "단단한, 뻣뻣한, 엄격한, 융통성 없는"
     },
     {
       "word": "rigorous",
@@ -10362,6 +12756,13 @@
       "koreanMeaning": "통제 불능의, 위험한, 악당의"
     },
     {
+      "word": "ROTC",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "Reserve Officers' Training Corps: a college program that trains students to become commissioned officers in the armed forces",
+      "koreanMeaning": "학생군사교육단, 학군단"
+    },
+    {
       "word": "roughly",
       "partOfSpeech": "adv.",
       "grammarInfo": "",
@@ -10374,6 +12775,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a noisy disturbance, argument, or commotion",
       "koreanMeaning": "야단법석, 큰 소동"
+    },
+    {
+      "word": "rugged",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "having a rough, uneven, and rocky surface; strong, sturdy, and able to withstand hard use",
+      "koreanMeaning": "울퉁불퉁한, 험준한, 튼튼한, 강인한"
     },
     {
       "word": "rummage",
@@ -10565,6 +12973,13 @@
       "koreanMeaning": "(색의) 채도, 백색과의 혼합 정도"
     },
     {
+      "word": "savagery",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "extreme cruelty, violence, and brutality",
+      "koreanMeaning": "야만성, 잔혹함, 잔인한 행위"
+    },
+    {
       "word": "savvy",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -10579,6 +12994,13 @@
       "koreanMeaning": "요령, 식견, 상식"
     },
     {
+      "word": "scalpel",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a very small, sharp surgical knife used by doctors during operations and dissections",
+      "koreanMeaning": "메스, 외과용 칼"
+    },
+    {
       "word": "scam",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -10591,6 +13013,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to trick someone in order to get money from them illegally",
       "koreanMeaning": "사기를 치다, 속여 빼앗다"
+    },
+    {
+      "word": "scarcity",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "a situation in which something is not easy to find or obtain because there is a shortage of it",
+      "koreanMeaning": "부족, 결핍, 희소성"
     },
     {
       "word": "scatter",
@@ -10691,6 +13120,13 @@
       "koreanMeaning": "날카로운 비명, 찢어지는 듯한 소리"
     },
     {
+      "word": "scrotum",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the pouch of skin behind the penis that holds and protects the testes",
+      "koreanMeaning": "음낭"
+    },
+    {
       "word": "scrupulous",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -10775,6 +13211,13 @@
       "koreanMeaning": "유혹하다, 부추기다, 꾀다"
     },
     {
+      "word": "seemingly",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "appearing to be true or real on the surface, even though it may not actually be so; apparently",
+      "koreanMeaning": "겉보기에는, 외관상으로, ~인 듯이"
+    },
+    {
       "word": "self-contained",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -10808,6 +13251,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a solid material such as silicon that conducts electricity better than an insulator but not as well as a metal, used in electronics",
       "koreanMeaning": "반도체"
+    },
+    {
+      "word": "Senate",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[singular]",
+      "englishMeaning": "the upper and smaller chamber of the US Congress and several other legislatures, with two members from each US state",
+      "koreanMeaning": "상원(미국 연방 의회 등의)"
+    },
+    {
+      "word": "senator",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an elected member of a senate",
+      "koreanMeaning": "상원 의원"
     },
     {
       "word": "sentence",
@@ -10866,6 +13323,13 @@
       "koreanMeaning": "세레나데를 불러주다"
     },
     {
+      "word": "serial killer",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person who murders three or more people in separate events over a period of time",
+      "koreanMeaning": "연쇄 살인범"
+    },
+    {
       "word": "serrated",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -10880,11 +13344,25 @@
       "koreanMeaning": "하인, 종"
     },
     {
+      "word": "serve time",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to spend a period of time in prison as a legal punishment for a crime",
+      "koreanMeaning": "복역하다, 징역을 살다"
+    },
+    {
       "word": "set one's teeth on edge",
       "partOfSpeech": "idm.",
       "grammarInfo": "",
       "englishMeaning": "to make someone's body feel tense or uncomfortable",
       "koreanMeaning": "초조하고 불쾌하게 하다"
+    },
+    {
+      "word": "setback",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a problem or reversal that delays or prevents progress, or makes a situation worse than before",
+      "koreanMeaning": "차질, 좌절, 후퇴, 방해"
     },
     {
       "word": "settlement",
@@ -10985,6 +13463,20 @@
       "koreanMeaning": "단기적인, 단기간의"
     },
     {
+      "word": "shortage",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "a situation in which there is not enough of something that people need or want",
+      "koreanMeaning": "부족, 결핍, 품귀"
+    },
+    {
+      "word": "shortcut",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a quicker or shorter route to get somewhere; a faster method of doing something",
+      "koreanMeaning": "지름길, 단축 방법, 단축키"
+    },
+    {
       "word": "shortly",
       "partOfSpeech": "adv.",
       "grammarInfo": "",
@@ -10997,6 +13489,13 @@
       "grammarInfo": "",
       "englishMeaning": "to behave in a way intended to attract attention or admiration from others",
       "koreanMeaning": "으스대다, 과시하다"
+    },
+    {
+      "word": "shrink",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to become smaller in size, amount, or value, or to make something smaller",
+      "koreanMeaning": "줄어들다, 수축하다, 위축되다"
     },
     {
       "word": "shroud",
@@ -11083,6 +13582,13 @@
       "koreanMeaning": "회의적인, 의심 많은"
     },
     {
+      "word": "skepticism",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "an attitude of doubting that claims, statements, or beliefs are true or useful",
+      "koreanMeaning": "회의론, 회의주의, 의심"
+    },
+    {
       "word": "skip",
       "partOfSpeech": "v.",
       "grammarInfo": "[T] [I]",
@@ -11125,11 +13631,32 @@
       "koreanMeaning": "학살하다, 도살하다"
     },
     {
+      "word": "slavishly",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "in a way that copies or obeys someone or something completely without original thought or independence",
+      "koreanMeaning": "맹목적으로, 노예처럼, 독창성 없이"
+    },
+    {
       "word": "slay",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
       "englishMeaning": "to kill a person or animal in a violent way",
       "koreanMeaning": "죽이다, 살해하다"
+    },
+    {
+      "word": "sled",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a vehicle with smooth runners instead of wheels, used for traveling or carrying loads over snow and ice",
+      "koreanMeaning": "썰매"
+    },
+    {
+      "word": "sled",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to ride or travel on a sled over snow or ice",
+      "koreanMeaning": "썰매를 타다, 썰매로 나르다"
     },
     {
       "word": "sleeper agent",
@@ -11216,6 +13743,13 @@
       "koreanMeaning": "잠자다"
     },
     {
+      "word": "small intestine",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the long, narrow coiled tube between the stomach and large intestine where most digestion and nutrient absorption occur",
+      "koreanMeaning": "소장, 작은창자"
+    },
+    {
       "word": "small-time",
       "partOfSpeech": "adj.",
       "grammarInfo": "[informal]",
@@ -11235,6 +13769,48 @@
       "grammarInfo": "",
       "englishMeaning": "to buy or take something quickly or eagerly",
       "koreanMeaning": "덥석 사버리다, 지르다"
+    },
+    {
+      "word": "snide",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "expressing criticism or mockery in an indirect, unkind, and superior way",
+      "koreanMeaning": "비꼬는, 빈정대는, 은근히 깎아내리는"
+    },
+    {
+      "word": "sniff",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to breathe air in quickly and audibly through the nose, either to smell something or because you are crying or have a cold",
+      "koreanMeaning": "코를 킁킁거리다, 냄새를 맡다"
+    },
+    {
+      "word": "sniff",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an act or sound of breathing air in quickly through the nose",
+      "koreanMeaning": "코를 킁킁거림, 냄새 맡기"
+    },
+    {
+      "word": "snuff sth out",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to extinguish a candle or flame; to bring something to a sudden and forceful end",
+      "koreanMeaning": "(촛불·희망·목숨 등을) 끄다, 끝장내다, 진압하다"
+    },
+    {
+      "word": "social security",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a government system that provides regular financial support to people who are retired, unemployed, or unable to work",
+      "koreanMeaning": "사회 보장 제도, 국민연금"
+    },
+    {
+      "word": "socialism",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a political and economic system in which major industries and resources are owned or regulated by the community or government to promote social equality",
+      "koreanMeaning": "사회주의"
     },
     {
       "word": "society",
@@ -11335,6 +13911,27 @@
       "koreanMeaning": "(물고기·개구리 등의) 알, 자식"
     },
     {
+      "word": "sphere",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a completely round three-dimensional object like a ball; an area of activity, interest, or influence",
+      "koreanMeaning": "구, 구체, 영역, 분야"
+    },
+    {
+      "word": "spillover",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "an effect, activity, or quantity that spreads beyond its original limit or area into another field or place",
+      "koreanMeaning": "파급 효과, 확산, 넘침"
+    },
+    {
+      "word": "spinal cord",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the thick bundle of nerves inside the backbone that connects the brain to nerves throughout the body",
+      "koreanMeaning": "척수"
+    },
+    {
       "word": "spinster",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [old-fashioned] [disapproving] [insulting]",
@@ -11347,6 +13944,13 @@
       "grammarInfo": "",
       "englishMeaning": "relating to the human spirit or soul rather than physical things; relating to religion",
       "koreanMeaning": "정신적인, 영적인, 종교적인"
+    },
+    {
+      "word": "spleen",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an organ near the stomach that filters old red blood cells and helps the immune system fight infection",
+      "koreanMeaning": "비장, 지라"
     },
     {
       "word": "spoil",
@@ -11391,6 +13995,20 @@
       "koreanMeaning": "발견하다, 알아채다"
     },
     {
+      "word": "sprain",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an injury to a joint such as an ankle or wrist caused by suddenly twisting or stretching the ligaments",
+      "koreanMeaning": "삠, 염좌"
+    },
+    {
+      "word": "sprain",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to injure a joint by twisting it suddenly without breaking the bone",
+      "koreanMeaning": "삐다, 접질리다"
+    },
+    {
       "word": "spruce up",
       "partOfSpeech": "phrV.",
       "grammarInfo": "",
@@ -11403,6 +14021,27 @@
       "grammarInfo": "[U]",
       "englishMeaning": "the beginning stage or starting point",
       "koreanMeaning": "시작점, 출발점, 원점"
+    },
+    {
+      "word": "stable",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "firmly fixed and not likely to move, fall, or change suddenly; calm and steady",
+      "koreanMeaning": "안정된, 견고한, 차분한"
+    },
+    {
+      "word": "stable",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a building in which horses are kept and fed",
+      "koreanMeaning": "마구간, 외양간"
+    },
+    {
+      "word": "staggering",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "so great, shocking, or surprising that it is hard to believe",
+      "koreanMeaning": "충격적인, 어마어마한, 믿기 힘든"
     },
     {
       "word": "stagnant",
@@ -11433,6 +14072,13 @@
       "koreanMeaning": "대기하다, 방관하다, 지지하다"
     },
     {
+      "word": "stand for",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to be an abbreviation or symbol of something; to represent a particular idea or principle",
+      "koreanMeaning": "~를 의미하다, ~를 상징하다, ~의 약자이다"
+    },
+    {
       "word": "standard deviation",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -11447,11 +14093,32 @@
       "koreanMeaning": "표준화하다, 통일하다"
     },
     {
+      "word": "start over",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to begin doing something again from the very beginning, especially after a mistake or failure",
+      "koreanMeaning": "처음부터 다시 시작하다"
+    },
+    {
+      "word": "starve",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to suffer or die because you do not have enough food to eat; to feel very hungry",
+      "koreanMeaning": "굶주리다, 아사하다, 굶기다"
+    },
+    {
       "word": "stationary",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "not moving, or not intended to be moved; fixed in one place",
       "koreanMeaning": "정지된, 움직이지 않는, 고정된"
+    },
+    {
+      "word": "statistician",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a mathematician or expert who collects, analyzes, and interprets numerical data using statistics",
+      "koreanMeaning": "통계학자"
     },
     {
       "word": "statistics",
@@ -11494,6 +14161,20 @@
       "grammarInfo": "[informal]",
       "englishMeaning": "to be very noticeable in usually a bad way",
       "koreanMeaning": "(불쾌한 방식으로) 아주 두드러지다, 눈에 확 튀다"
+    },
+    {
+      "word": "stomach",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the internal organ in the abdomen where food begins to be broken down and digested",
+      "koreanMeaning": "위, 복부, 배"
+    },
+    {
+      "word": "stomach",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to tolerate or accept something unpleasant, shocking, or difficult without complaining",
+      "koreanMeaning": "참다, 견디다, 소화하다"
     },
     {
       "word": "stool-pigeon",
@@ -11608,6 +14289,13 @@
       "koreanMeaning": "입장권 같은 표에서 한 쪽을 떼어주고 남은 부분"
     },
     {
+      "word": "stubborn",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "determined not to change your mind, attitude, or plans even when given good reasons; difficult to remove or deal with",
+      "koreanMeaning": "완고한, 고집 센, 잘 없어지지 않는"
+    },
+    {
       "word": "sub rosa",
       "partOfSpeech": "adv.",
       "grammarInfo": "[formal]",
@@ -11620,6 +14308,20 @@
       "grammarInfo": "[I]",
       "englishMeaning": "to become less strong or intense",
       "koreanMeaning": "가라앉다, 진정되다"
+    },
+    {
+      "word": "subsidize",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to pay part of the cost of producing or providing something so that prices stay lower or a business can continue",
+      "koreanMeaning": "보조금을 지급하다, 지원하다"
+    },
+    {
+      "word": "subsidy",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "money paid by a government or organization to help an industry or business keep prices low or stay active",
+      "koreanMeaning": "보조금, 장려금"
     },
     {
       "word": "substance",
@@ -11643,11 +14345,32 @@
       "koreanMeaning": "상당히, 크게, 실질적으로"
     },
     {
+      "word": "substitute",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a person or thing that takes the place of someone or something else",
+      "koreanMeaning": "대체물, 대용품, 대리인, 교체 선수"
+    },
+    {
+      "word": "substitute",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to use or put someone or something in place of another",
+      "koreanMeaning": "대체하다, 대신하다, 교체하다"
+    },
+    {
       "word": "successful",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
       "englishMeaning": "achieving the results wanted or hoped for",
       "koreanMeaning": "성공적인"
+    },
+    {
+      "word": "successive",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "following immediately one after the other without a break",
+      "koreanMeaning": "연속적인, 연이은, 잇따른"
     },
     {
       "word": "succumb",
@@ -11662,6 +14385,13 @@
       "grammarInfo": "",
       "englishMeaning": "quickly and unexpectedly",
       "koreanMeaning": "갑자기, 불현듯"
+    },
+    {
+      "word": "sulfur",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a pale yellow nonmetallic chemical element that burns with a blue flame and a strong smell",
+      "koreanMeaning": "황, 유황"
     },
     {
       "word": "summarize",
@@ -11706,6 +14436,13 @@
       "koreanMeaning": "표면적인, 피상적인, 얕은"
     },
     {
+      "word": "supervise",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T] [I]",
+      "englishMeaning": "to watch and direct a person, group, or activity to make sure everything is done properly and safely",
+      "koreanMeaning": "감독하다, 관리하다, 지도하다"
+    },
+    {
       "word": "supply",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -11739,6 +14476,13 @@
       "grammarInfo": "",
       "englishMeaning": "according to what is generally assumed, claimed, or believed, though not proven",
       "koreanMeaning": "아마, 추정상, 소문에 의하면"
+    },
+    {
+      "word": "suprarenal gland",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "either of the two small endocrine glands located on top of the kidneys that produce adrenaline and cortisol; adrenal gland",
+      "koreanMeaning": "부신(콩팥위샘)"
     },
     {
       "word": "supremacy",
@@ -11790,6 +14534,20 @@
       "koreanMeaning": "추측, 짐작"
     },
     {
+      "word": "surplus",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "an amount of something that is extra or left over after all needs have been met",
+      "koreanMeaning": "잉여, 과잉, 흑자"
+    },
+    {
+      "word": "surplus",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "more than what is needed or used; extra",
+      "koreanMeaning": "잉여의, 과잉의, 남는"
+    },
+    {
       "word": "surrender",
       "partOfSpeech": "v.",
       "grammarInfo": "[I] [T]",
@@ -11830,6 +14588,13 @@
       "grammarInfo": "",
       "englishMeaning": "making you feel that something is wrong, dishonest, or illegal; not trusting someone",
       "koreanMeaning": "의심스러운, 수상한, 의심하는"
+    },
+    {
+      "word": "sustain damage",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to suffer physical harm, injury, or destruction from an accident, attack, or disaster",
+      "koreanMeaning": "피해를 입다, 손상을 입다"
     },
     {
       "word": "swear",
@@ -11923,6 +14688,13 @@
       "koreanMeaning": "오점, 오염, 기미"
     },
     {
+      "word": "take a dive",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to fall, drop, or become worse suddenly and sharply; to pretend to be knocked down in a fight",
+      "koreanMeaning": "급격히 악화되다, 폭락하다, 고의로 쓰러지다"
+    },
+    {
       "word": "take a load off one's feet",
       "partOfSpeech": "idm.",
       "grammarInfo": "[informal]",
@@ -11935,6 +14707,13 @@
       "grammarInfo": "",
       "englishMeaning": "to deal with, handle, or look after something that needs attention",
       "koreanMeaning": "~을 처리하다, ~을 돌보다"
+    },
+    {
+      "word": "take into account",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "to consider or remember a particular fact or circumstance when judging a situation or making a decision",
+      "koreanMeaning": "~을 고려하다, 참작하다"
     },
     {
       "word": "take place",
@@ -11970,6 +14749,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to aim or direct something at a particular person, group, or goal",
       "koreanMeaning": "목표로 삼다, 겨냥하다"
+    },
+    {
+      "word": "tariff",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a tax imposed by a government on goods imported from or exported to other countries",
+      "koreanMeaning": "관세, 관세율, 요금표"
     },
     {
       "word": "tatter",
@@ -12028,6 +14814,20 @@
       "koreanMeaning": "경향, 추세, 성향"
     },
     {
+      "word": "tendon",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a strong, flexible band of fibrous tissue that attaches a muscle to a bone",
+      "koreanMeaning": "힘줄, 건(腱)"
+    },
+    {
+      "word": "tension",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "a feeling of nervousness, worry, or conflict; the force that stretches a rope, wire, or muscle tight",
+      "koreanMeaning": "긴장, 긴장감, 장력"
+    },
+    {
       "word": "tenure",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -12070,11 +14870,25 @@
       "koreanMeaning": "증거, 입증, 유언장"
     },
     {
+      "word": "testify",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to make a formal statement in a court of law about what you saw or know; to serve as clear evidence",
+      "koreanMeaning": "증언하다, 입증하다, 증명하다"
+    },
+    {
       "word": "testimony",
       "partOfSpeech": "n.",
       "grammarInfo": "[U] [C]",
       "englishMeaning": "a formal spoken or written statement given by a witness in a court of law; clear proof of something",
       "koreanMeaning": "증언, 진술, 증거"
+    },
+    {
+      "word": "testis",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "either of the two male reproductive glands that produce sperm and male hormones such as testosterone",
+      "koreanMeaning": "고환, 정소"
     },
     {
       "word": "thank",
@@ -12089,6 +14903,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "the main subject or idea in a piece of writing, speech, or work of art",
       "koreanMeaning": "주제, 테마"
+    },
+    {
+      "word": "theorem",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a formal statement or rule in mathematics or logic that can be proved to be true by reasoning from accepted truths",
+      "koreanMeaning": "정리(定理)"
     },
     {
       "word": "theoretical",
@@ -12119,6 +14940,13 @@
       "koreanMeaning": "그로 인해, 그것에 의하여"
     },
     {
+      "word": "thereof",
+      "partOfSpeech": "adv.",
+      "grammarInfo": "",
+      "englishMeaning": "of that or from that thing just mentioned",
+      "koreanMeaning": "그것의, 그로부터, 그에 관하여"
+    },
+    {
       "word": "thermometer",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -12131,6 +14959,13 @@
       "grammarInfo": "[C] [U]",
       "englishMeaning": "a statement that you will harm someone if they do not do what you want, or a danger that something bad may happen",
       "koreanMeaning": "위협, 협박"
+    },
+    {
+      "word": "threshold",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the floor or strip of wood or stone at the bottom of a doorway; the level or point at which something starts to happen or take effect",
+      "koreanMeaning": "문지방, 문턱, 한계점, 문턱값, 시작점"
     },
     {
       "word": "thrive",
@@ -12168,6 +15003,13 @@
       "koreanMeaning": "밀침, 찌르기, 추진력, 요지"
     },
     {
+      "word": "thyroid gland",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a butterfly-shaped gland in the front of the neck that produces hormones controlling growth and metabolism",
+      "koreanMeaning": "갑상선, 갑상샘"
+    },
+    {
       "word": "timeless",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -12180,6 +15022,13 @@
       "grammarInfo": "(about sth / that S+V)",
       "englishMeaning": "to give useful or secret information to someone",
       "koreanMeaning": "(불법적인 일이 발생할 것임을) ~에게 제보하다, 귀띔해 주다"
+    },
+    {
+      "word": "tipsy",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "slightly drunk from drinking alcohol, feeling unsteady or lightheaded",
+      "koreanMeaning": "얼근히 취한, 알딸딸한"
     },
     {
       "word": "tissue",
@@ -12245,6 +15094,13 @@
       "koreanMeaning": "고문하다, 몹시 괴롭히다"
     },
     {
+      "word": "trade-off",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a balance achieved between two desirable but incompatible things, where you accept less of one in order to get more of another",
+      "koreanMeaning": "상충 관계, 절충, 교환 조건"
+    },
+    {
       "word": "tradition",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -12278,6 +15134,13 @@
       "grammarInfo": "[T] [I] (trample on sth)",
       "englishMeaning": "to treat other people's rights, wishes, or feelings as if they are worthless or not important",
       "koreanMeaning": "(권리·감정 등을) 유린하다, 짓밟다"
+    },
+    {
+      "word": "tranquility",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a peaceful, calm, and quiet state without noise, violence, or worry",
+      "koreanMeaning": "평온, 고요, 안녕"
     },
     {
       "word": "transaction",
@@ -12322,6 +15185,13 @@
       "koreanMeaning": "반역, 반역죄"
     },
     {
+      "word": "treaty",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a formal written agreement between two or more countries, especially one ending a war or establishing trade",
+      "koreanMeaning": "조약, 협정"
+    },
+    {
       "word": "tremendous",
       "partOfSpeech": "adj.",
       "grammarInfo": "",
@@ -12334,6 +15204,13 @@
       "grammarInfo": "[C] [U]",
       "englishMeaning": "a formal examination of evidence in a court of law; a test of performance or quality",
       "koreanMeaning": "재판, 시도, 시련"
+    },
+    {
+      "word": "trickery",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the use of dishonest tricks and clever lies to deceive or cheat people",
+      "koreanMeaning": "속임수, 계략, 사기"
     },
     {
       "word": "trillion",
@@ -12399,6 +15276,20 @@
       "koreanMeaning": "결핵"
     },
     {
+      "word": "tumor",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an abnormal mass or swelling of tissue formed when cells in the body grow and divide too quickly",
+      "koreanMeaning": "종양, 혹"
+    },
+    {
+      "word": "turmoil",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a state of great confusion, disorder, uncertainty, or emotional disturbance",
+      "koreanMeaning": "혼란, 소동, 동요"
+    },
+    {
       "word": "turncoat",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -12413,11 +15304,46 @@
       "koreanMeaning": "사용법 안내, 개별 지도, 튜토리얼"
     },
     {
+      "word": "typical",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "having the usual qualities or features of a particular type of person, thing, or group; representative",
+      "koreanMeaning": "전형적인, 대표적인, 보통의"
+    },
+    {
+      "word": "tyranny",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "cruel and unfair government or control by a ruler who holds absolute power",
+      "koreanMeaning": "폭정, 전제 정치, 횡포"
+    },
+    {
+      "word": "ulterior",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "kept hidden and secret, especially a real motive or purpose behind an apparently innocent action",
+      "koreanMeaning": "숨은, 배후의, 은밀한"
+    },
+    {
       "word": "ultimately",
       "partOfSpeech": "adv.",
       "grammarInfo": "",
       "englishMeaning": "finally, after a series of events or a long process",
       "koreanMeaning": "궁극적으로, 결국"
+    },
+    {
+      "word": "UN",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "United Nations: an international organization formed in 1945 to maintain international peace, security, and cooperation among countries",
+      "koreanMeaning": "국제연합, 유엔"
+    },
+    {
+      "word": "unanimous",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "fully in agreement, with every single person sharing the same opinion or vote",
+      "koreanMeaning": "만장일치의, 이의 없는"
     },
     {
       "word": "unaware",
@@ -12432,6 +15358,13 @@
       "grammarInfo": "",
       "englishMeaning": "strange, mysterious, and difficult to explain in a way that feels slightly unsettling",
       "koreanMeaning": "이상한, 묘한, 기이한"
+    },
+    {
+      "word": "uncertainty",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U] [C]",
+      "englishMeaning": "the state of not being definite, sure, or predictable about what will happen",
+      "koreanMeaning": "불확실성, 반신반의, 불확실한 것"
     },
     {
       "word": "unchallenged",
@@ -12567,11 +15500,32 @@
       "koreanMeaning": "꿈에도 생각지 못한, 상상도 못 한"
     },
     {
+      "word": "unemployment",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the state of not having a paid job, or the number of people in a country who do not have jobs",
+      "koreanMeaning": "실업, 실직, 실업률"
+    },
+    {
+      "word": "unfettered",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "not restricted, controlled, or limited by laws, rules, or restraints",
+      "koreanMeaning": "구속받지 않는, 자유로운, 제한이 없는"
+    },
+    {
       "word": "unfold",
       "partOfSpeech": "v.",
       "grammarInfo": "[I] [T]",
       "englishMeaning": "to open or spread out something that was folded; to gradually develop and become known",
       "koreanMeaning": "펼쳐지다, 펴다, 전개되다"
+    },
+    {
+      "word": "UNICEF",
+      "partOfSpeech": "abbr.",
+      "grammarInfo": "",
+      "englishMeaning": "United Nations Children's Fund: a UN agency that provides humanitarian aid, healthcare, and education to children worldwide",
+      "koreanMeaning": "유니세프(유엔아동기금)"
     },
     {
       "word": "unique",
@@ -12630,11 +15584,32 @@
       "koreanMeaning": "~에 휘말려, ~에 몰두하여"
     },
     {
+      "word": "upbringing",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C] [U]",
+      "englishMeaning": "the way a child is cared for, taught, and raised while growing up",
+      "koreanMeaning": "양육, 가정교육, 훈육"
+    },
+    {
       "word": "uphold",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
       "englishMeaning": "to support, defend, or maintain a law, principle, or decision",
       "koreanMeaning": "지지하다, 옹호하다, 유지하다"
+    },
+    {
+      "word": "urbane",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "polite, confident, refined, and socially sophisticated in manner",
+      "koreanMeaning": "세련된, 도시적인, 예의 바른"
+    },
+    {
+      "word": "urethra",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the tube through which urine passes from the bladder out of the body",
+      "koreanMeaning": "요도"
     },
     {
       "word": "urge",
@@ -12649,6 +15624,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a strong wish or impulse to do something",
       "koreanMeaning": "충동, 강한 욕구"
+    },
+    {
+      "word": "urine",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the yellowish liquid waste produced by the kidneys and released from the body through the urethra",
+      "koreanMeaning": "소변, 오줌"
+    },
+    {
+      "word": "urn",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a tall, rounded vase with a foot and often a lid, especially one used to hold the ashes of a cremated person",
+      "koreanMeaning": "유골함, 항아리, 대형 보온 물통"
     },
     {
       "word": "utmost",
@@ -12684,6 +15673,13 @@
       "grammarInfo": "[T] [I]",
       "englishMeaning": "to clean a floor or carpet using a vacuum cleaner",
       "koreanMeaning": "진공청소기로 청소하다"
+    },
+    {
+      "word": "vagina",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the muscular canal in female mammals that leads from the uterus to the outside of the body",
+      "koreanMeaning": "질(여성 생식기)"
     },
     {
       "word": "vagrant",
@@ -12742,6 +15738,20 @@
       "koreanMeaning": "(분노를 담아) 격렬한"
     },
     {
+      "word": "vehicle",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a machine with wheels and an engine, such as a car, bus, or truck, used for transporting people or goods; a means for expressing ideas",
+      "koreanMeaning": "차량, 탈것, 운송 수단, 매개체"
+    },
+    {
+      "word": "vein",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "any of the blood vessels that carry blood from the body back toward the heart; a thin line on a leaf",
+      "koreanMeaning": "정맥, 잎맥, 광맥"
+    },
+    {
       "word": "velocity",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -12777,6 +15787,13 @@
       "koreanMeaning": "짐작해 보다, 추측해 보다"
     },
     {
+      "word": "verification",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "the act or process of proving or checking that something is true, accurate, or valid",
+      "koreanMeaning": "검증, 확인, 입증"
+    },
+    {
       "word": "verify",
       "partOfSpeech": "v.",
       "grammarInfo": "[T]",
@@ -12789,6 +15806,62 @@
       "grammarInfo": "[only in plural]",
       "englishMeaning": "small insects and animals such as fleas or mice that are sometimes harmful to plants or other animals and that are difficult to get rid of",
       "koreanMeaning": "해충, 해수"
+    },
+    {
+      "word": "vertex",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "the highest point of something, or the point where two lines or edges meet to form an angle",
+      "koreanMeaning": "꼭짓점, 정점"
+    },
+    {
+      "word": "vertical",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "",
+      "englishMeaning": "standing, pointing, or moving straight up and down at a right angle to a horizontal surface",
+      "koreanMeaning": "수직의, 세로의"
+    },
+    {
+      "word": "vertical",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a line, plane, or position that goes straight up and down",
+      "koreanMeaning": "수직선, 수직면"
+    },
+    {
+      "word": "vertigo",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[U]",
+      "englishMeaning": "a dizzy sensation of spinning or losing balance, often caused by looking down from a high place or an inner ear disorder",
+      "koreanMeaning": "현기증, 어지럼증"
+    },
+    {
+      "word": "vest",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to officially grant legal power, authority, or property rights to a person or institution",
+      "koreanMeaning": "(권한·재산 등을) 부여하다, 귀속시키다"
+    },
+    {
+      "word": "vest",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a sleeveless piece of clothing worn over a shirt or under a jacket",
+      "koreanMeaning": "조끼"
+    },
+    {
+      "word": "vestige",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a small remaining sign, trace, or part of something that once existed or was much larger",
+      "koreanMeaning": "흔적, 자취, 잔재"
+    },
+    {
+      "word": "vex",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to annoy, irritate, or worry someone, especially over a difficult or persistent problem",
+      "koreanMeaning": "짜증나게 하다, 괴롭히다, 속상하게 하다"
     },
     {
       "word": "via",
@@ -12840,6 +15913,13 @@
       "koreanMeaning": "비열한, 극악무도한, 지독히 불쾌한"
     },
     {
+      "word": "vindicate",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to prove that someone is free from blame or suspicion, or that a belief or decision was right",
+      "koreanMeaning": "정당성을 입증하다, 혐의를 벗겨주다, 옹호하다"
+    },
+    {
       "word": "violation",
       "partOfSpeech": "n.",
       "grammarInfo": "[C] [U]",
@@ -12887,6 +15967,13 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a mountain with a large opening at the top through which lava, ash, and hot gases escape",
       "koreanMeaning": "화산"
+    },
+    {
+      "word": "vouch for",
+      "partOfSpeech": "phrV.",
+      "grammarInfo": "",
+      "englishMeaning": "to state from your own experience or knowledge that someone is honest and reliable, or that something is true",
+      "koreanMeaning": "~을 보증하다, ~이 사실임을 증명하다"
     },
     {
       "word": "vulnerable",
@@ -12938,6 +16025,20 @@
       "koreanMeaning": "내기를 걸다, 단언하다"
     },
     {
+      "word": "walk-up",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an apartment building with several floors that does not have an elevator, so residents must climb the stairs",
+      "koreanMeaning": "엘리베이터가 없는 다층 건물(아파트)"
+    },
+    {
+      "word": "walk-up",
+      "partOfSpeech": "adj.",
+      "grammarInfo": "[only before noun]",
+      "englishMeaning": "located in a multi-story building without an elevator, or accessible directly by walking up without an appointment",
+      "koreanMeaning": "엘리베이터가 없는(고층 건물의), 걸어서 이용할 수 있는"
+    },
+    {
       "word": "wander",
       "partOfSpeech": "v.",
       "grammarInfo": "[I] [T]",
@@ -12978,6 +16079,20 @@
       "grammarInfo": "[C]",
       "englishMeaning": "a military leader who controls a region or country by force and is not controlled by a central government",
       "koreanMeaning": "군벌, 전쟁 지도자"
+    },
+    {
+      "word": "warrant",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "an official legal document signed by a judge allowing the police to arrest someone or search a place; a good reason",
+      "koreanMeaning": "영장, 정당한 이유, 보증"
+    },
+    {
+      "word": "warrant",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[T]",
+      "englishMeaning": "to make a particular action, reaction, or attention necessary or justified",
+      "koreanMeaning": "~을 정당화하다, ~할 만하다, 보증하다"
     },
     {
       "word": "wart",
@@ -13064,6 +16179,20 @@
       "koreanMeaning": "(일시적인) 기분, 변덕"
     },
     {
+      "word": "whine",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I] [T]",
+      "englishMeaning": "to make a long, high-pitched crying sound; to complain repeatedly in an annoying, childish voice",
+      "koreanMeaning": "칭얼거리다, 낑낑거리다, 투덜대다"
+    },
+    {
+      "word": "whine",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a high-pitched complaining sound or an annoying, continuous complaint",
+      "koreanMeaning": "칭얼거리는 소리, 낑낑거림, 불평"
+    },
+    {
       "word": "whip",
       "partOfSpeech": "n.",
       "grammarInfo": "[C]",
@@ -13127,6 +16256,20 @@
       "koreanMeaning": "책략, 간계, 농간"
     },
     {
+      "word": "wince",
+      "partOfSpeech": "v.",
+      "grammarInfo": "[I]",
+      "englishMeaning": "to make a sudden, slight facial expression or movement of pain, shock, or embarrassment",
+      "koreanMeaning": "움찔하다, (고통·당혹감으로) 얼굴을 찡그리다"
+    },
+    {
+      "word": "wince",
+      "partOfSpeech": "n.",
+      "grammarInfo": "[C]",
+      "englishMeaning": "a sudden involuntary tightening of the face or body caused by pain or discomfort",
+      "koreanMeaning": "움찔함, 얼굴을 찡그림"
+    },
+    {
       "word": "wisdom",
       "partOfSpeech": "n.",
       "grammarInfo": "[U]",
@@ -13153,6 +16296,13 @@
       "grammarInfo": "[T]",
       "englishMeaning": "to refuse to give something such as information, permission, or money that someone wants or expects",
       "koreanMeaning": "보류하다, 주지 않다, 억누르다"
+    },
+    {
+      "word": "without further ado",
+      "partOfSpeech": "idm.",
+      "grammarInfo": "",
+      "englishMeaning": "without wasting any more time or making any unnecessary delay before starting something",
+      "koreanMeaning": "더 이상 지체하지 않고, 곧바로"
     },
     {
       "word": "witness",
